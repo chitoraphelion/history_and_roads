@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мобилизация 1914</title><link rel="stylesheet" href="assets/style.css">
+<style>
+.mwrap{position:relative;height:62vh;min-height:420px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+#mmap{width:100%;height:100%;display:block}
+#mtip{position:absolute;display:none;max-width:340px;background:rgba(26,26,25,.96);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:12.5px;pointer-events:none}
+#mlegend{position:absolute;left:10px;bottom:10px;background:rgba(26,26,25,.86);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:11.5px;color:var(--text-secondary);display:flex;flex-wrap:wrap;gap:3px 12px;max-width:70%}
+#mlegend .lg{display:inline-flex;align-items:center;gap:5px}#mlegend i{display:inline-block;width:10px;height:10px;border-radius:50%}
+#mlegend i.bar{width:22px;height:4px;border-radius:2px;background:linear-gradient(90deg,#464642,#f0efec)}
+.mctl{display:flex;gap:12px;align-items:center;margin:8px 0}.mctl input{flex:1}
+#mday{font-variant-numeric:tabular-nums;min-width:220px;color:var(--text-primary)}
+.facts li{margin:6px 0}
+</style></head>
+<body>
+<header class="top"><h1>Мобилизация 1914: Казанский округ и сосредоточение армий</h1><nav>{{NAV}}</nav></header>
+<div class="page">
+{{LEAD}}
+
+<h2>Движение эшелонов по дням</h2>
+<div class="mwrap"><canvas id="mmap" aria-label="Карта эшелонов по дням мобилизации"></canvas><div id="mtip"></div><div id="mlegend"></div></div>
+<div class="mctl"><button id="mplay" class="btns">Пауза</button><input id="mslider" type="range" min="1" max="70" value="1" aria-label="день мобилизации"><span id="mday"></span></div>
+<p class="small">Точки показывают эшелоны, отправленные за выбранные сутки. Чем светлее линия, тем ближе число поездов к пределу. Чтобы увидеть пропускную способность участка и источник, наведите на него указатель.</p>
+
+<h2>План № 19 и расчётные сроки перевозки</h2>
+{{PLAN_TEXT}}
+<ul class="small">
+<li>Белый контур обозначает сроки прибытия по проекту расписания (Зайончковский, с. 259–261).</li>
+<li>Цветная полоса начинается в день, когда в расчёте выгружено 5% эшелонов партии, и заканчивается при 95%. Бледная полоса означает, что к концу расчёта выгружено меньше 95%.</li>
+<li>Серая линия показывает дни, когда эшелоны партии становятся готовы к отправке.</li>
+<li>Вертикальная черта показывает день выгрузки 95% эшелонов в варианте, где маршруты заданы общим графиком, а на станциях поезда пропускают в порядке прибытия.</li>
+</ul>
+<div id="gantt"></div>
+<div id="mae"></div>
+
+<h2>Сравнение с событиями августа 1914 г.</h2>
+{{FACT_TEXT}}
+<ul class="facts" id="facts"></ul>
+
+<h2>Как новые линии меняют сроки перевозки</h2>
+{{CAND_TEXT}}
+<h3 class="small">Части готовы к отправке по плановым срокам</h3>
+<div id="cands"></div>
+<h3 class="small">Полевые корпуса готовы к отправке между М2 и М5</h3>
+<div id="cands_stress"></div>
+<div id="cands_tab"></div>
+
+<h2>Выбор маршрутов и очерёдность отправки</h2>
+{{HUMAN_TEXT}}
+<div id="human"></div>
+
+<h2>Модель и допущения</h2>
+{{ASSUMPTIONS}}
+</div>
+<script src="data/mob_1914.js"></script>
+<script src="assets/mob.js"></script>
+</body></html>

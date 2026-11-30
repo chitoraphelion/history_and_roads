@@ -1,0 +1,4162 @@
+# Карточки Codex. Диапазоны values: [начало, конец], обе границы включены.
+# Дни мобилизации не переведены в календарные даты.
+# Пробелы: в просмотренных местах не найдены точные даты окончания перевозок XVI/XXIV/Гренадерского;
+# не найдены универсальные нормы эшелонов для пд, кавдивизии и парка; не найден журнал Батраков.
+# Разночтения: XIX/Х1У; III Кавказский — 3-я по плану, 5-я и 4-я у Герасимова;
+# XXIV — парки на 49-й день при общем плановом итоге 40 дней.
+- id: cm-army1
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: "Состав1): Гвардейский, 1-й, Ш-й и IV-й арм. корпуса,\n 53, 54, 56, 57, 68, 72 и 73 пех. дивизии, 1 пол.\
+    \ тяж. арт.\n бриг., 1 и 2 гв., 1, 2 и 3 кав. дивизии и 1 отд. кавал.\n             15\n             *\n бригада.\
+    \ Всего        пех. див., 1 стр. бриг., 51Z2 кав. дивизий,\n и крепости Усть-Двинск и Ковно. Итого: $ 248 б\
+    \ а та л.,\n 170'/2 э с к. и сот., 900 о руд., 552 пул., 44 и и ж. ро­\n ты, 7 креп. арт. ба тал., 13 кон. и\
+    \ 16 пеш. сот. nö­\n l' р а н. стражи 2).\n        Сосредоточение. Главными силами               на среднем\n\
+    \ Немане между Ковной и Друскениками включительно."
+  claim: '1-я армия: состав и район по варианту А.'
+  values:
+  - name: corps
+    value:
+    - Гвардейский
+    - I
+    - III
+    - IV
+    unit: корпус
+    applies_to: 1-я армия
+  - name: separate_infantry_divisions
+    value:
+    - 53
+    - 54
+    - 56
+    - 57
+    - 68
+    - 72
+    - 73
+    unit: номер дивизии
+    applies_to: 1-я армия
+  - name: concentration_area
+    value: Ковно—Друскеники, средний Неман
+    unit: район
+    applies_to: 1-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-army2
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: "Состав: П-й, Vl-й, ХШ-й, XV-й и XXIll-й арм. корпуса,\n1 стр. бриг., 59, 76, 77 и 79 пех. дивизии, 2 пол.\
+    \ тяж.\nарт. бриг., 4, 5, 6 и 15 кав. дивизии и Кубанский каз. ди­\nвизион, крепости Новогеоргиевск и Осовец.\n\
+    \     Всего: 14 пех. див., I стр. бриг, и 4 кав. дивизии, или\n233 б ат., Мб^эск. и сот., 840 о р., 512 пул.,\
+    \ 45 ин ж. р.,\n9 к р. арт. б а т., 23 кон. и 23 пех. сот. п о г р. стражи 4).\n     Сосредоточение. Главными\
+    \ силами в районе Гродно,\nБелосток, Ломжа."
+  claim: '2-я армия: состав и район по варианту А.'
+  values:
+  - name: corps
+    value:
+    - II
+    - VI
+    - XIII
+    - XV
+    - XXIII
+    unit: корпус
+    applies_to: 2-я армия
+  - name: separate_infantry_divisions
+    value:
+    - 59
+    - 76
+    - 77
+    - 79
+    unit: номер дивизии
+    applies_to: 2-я армия
+  - name: concentration_area
+    value: Гродно—Белосток—Ломжа
+    unit: район
+    applies_to: 2-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-army5
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: "Состав: У-й, ХУП-й, ХХУ-й и Х1Х-Й арм. корпуса, 55,\n61, 70, 75 и 81 пех. дивизии, 5 пол. тяж. артил.\
+    \ бригада,\n7 кав., 1, 4 и 5 Донск. каз. дивизии, 2 и 3 отд. кав. бриг,\nи крепость Брест-Литовск.\n     Всего:\
+    \ 13 пех. дивизий, 4 кав. дивизии и 2 отд. кав.\nбригады, или 208 б ат., 1587а э с к. и сот., 768 о руд., 432\n\
+    пул., 42 и н ж. рот., 5 к р е п. а р т. б а т., 3 к о н. и 3 п е ш.\nсот. п о г р а н. стражи1).\n     Сосредоточение.\
+    \ Главные силы армии в районе\nКовель, Холм, Брест-Литовск."
+  claim: '5-я армия: состав и район по варианту А.'
+  values:
+  - name: corps
+    value:
+    - V
+    - XVII
+    - XXV
+    - XIX
+    unit: корпус
+    applies_to: 5-я армия
+  - name: separate_infantry_divisions
+    value:
+    - 55
+    - 61
+    - 70
+    - 75
+    - 81
+    unit: номер дивизии
+    applies_to: 5-я армия
+  - name: concentration_area
+    value: Ковель—Холм—Брест-Литовск
+    unit: район
+    applies_to: 5-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-army3-composition
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 'Состав: УП-й, 1Х-Й, Х-й, ХГй, ХП-й, ХХ1-Й, ХХГУ-й арм.
+
+    и Ш-й Кавк, корпуса, 58, 60, 65, 69 и 78 пех. дивизии, 4 пол.
+
+    тяж. арт. бриг., 9, 10, 11, 12 кавал., 2 св. каз., 3 Кавк, каз.,
+
+    1 и 2 Куб. каз. и Терек, каз. дивизии.'
+  claim: Восемь корпусов 3-й армии проекта 1912 года, включая XXIV и III Кавказский.
+  values:
+  - name: corps
+    value:
+    - VII
+    - IX
+    - X
+    - XI
+    - XII
+    - XXI
+    - XXIV
+    - III Кавказский
+    unit: корпус
+    applies_to: 3-я армия
+  - name: separate_infantry_divisions
+    value:
+    - 58
+    - 60
+    - 65
+    - 69
+    - 78
+    unit: номер дивизии
+    applies_to: 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-army3-two-groups
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 'Сосредоточение. В двух группах, в районах Дубно-
+
+    Ровненском и Проскуровском; непосредственное начальство­
+
+    вание последней группой объединяется в руках особого
+
+    генерала.'
+  claim: 3-я армия проекта 1912 года разделена на Дубно-Ровненскую и Проскуровскую группы; отдельной 8-й армии в
+    этом перечне ещё нет.
+  values:
+  - name: concentration_areas
+    value:
+    - Дубно—Ровно
+    - Проскуров
+    unit: район
+    applies_to: 3-я армия 1912
+  - name: separate_command
+    value: true
+    unit: логическое
+    applies_to: Проскуровская группа
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-ural
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: '259'
+  quote: 'Уральская
+
+    Люблин, 33—39 дни;'
+  claim: 'Уральская казачья дивизия; 4-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 33
+    - 39
+    unit: день мобилизации
+    applies_to: Уральская казачья дивизия; 4-я армия; войска
+  - name: destination
+    value: Люблин
+    unit: пункт
+    applies_to: Уральская казачья дивизия; 4-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-orenburg
+  src: zaionchkovsky1926
+  file_page: 258
+  printed: '262'
+  quote: Оренбургская каз. дивизия Петербург, 20—28 дни.
+  claim: 'Оренбургская казачья дивизия; 6-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 20
+    - 28
+    unit: день мобилизации
+    applies_to: Оренбургская казачья дивизия; 6-я армия; войска
+  - name: destination
+    value: Петербург
+    unit: пункт
+    applies_to: Оренбургская казачья дивизия; 6-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-v
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 'У-й (7 и 10 пех. дивизии) Ковель, войска 11—-12 дни мо­
+
+    билизации, парки и тылы 19—23 дни;'
+  claim: 'V корпус; 5-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 11
+    - 12
+    unit: день мобилизации
+    applies_to: V корпус; 5-я армия; войска
+  - name: destination
+    value: Ковель
+    unit: пункт
+    applies_to: V корпус; 5-я армия
+  - name: arrival_window
+    value:
+    - 19
+    - 23
+    unit: день мобилизации
+    applies_to: V корпус; 5-я армия; парки
+  - name: arrival_window
+    value:
+    - 19
+    - 23
+    unit: день мобилизации
+    applies_to: V корпус; 5-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 7
+    - 10
+    unit: номер дивизии
+    applies_to: V корпус; 5-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xvii
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 'ХУИ-й (3 и 35 пех дивизии) Ковель,
+
+    войска 12-18 дни, парки и тылы 17—21 дни;'
+  claim: 'XVII корпус; 5-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 12
+    - 18
+    unit: день мобилизации
+    applies_to: XVII корпус; 5-я армия; войска
+  - name: destination
+    value: Ковель
+    unit: пункт
+    applies_to: XVII корпус; 5-я армия
+  - name: arrival_window
+    value:
+    - 17
+    - 21
+    unit: день мобилизации
+    applies_to: XVII корпус; 5-я армия; парки
+  - name: arrival_window
+    value:
+    - 17
+    - 21
+    unit: день мобилизации
+    applies_to: XVII корпус; 5-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 3
+    - 35
+    unit: номер дивизии
+    applies_to: XVII корпус; 5-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xix
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 'Х1У-й(17 и 38 пех. дивизии)
+
+    Ковель (17 дин.) 1 — 10 дни; Брест (38 див.) с 1 дня;'
+  claim: 'XIX корпус: 17-я пд в Ковель на 1–10-й дни, 38-я пд в Бресте с первого дня.'
+  values:
+  - name: arrival_window
+    value:
+    - 1
+    - 10
+    unit: день мобилизации
+    applies_to: 17 пд; Ковель
+  - name: present_from
+    value: 1
+    unit: день мобилизации
+    applies_to: 38 пд; Брест
+  - name: infantry_divisions
+    value:
+    - 17
+    - 38
+    unit: номер дивизии
+    applies_to: XIX корпус
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: В OCR строки «Х1У-й», но в составе армии XIX; интерпретация по дивизиям, сверить скан.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xxv
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 'ХХУ-й (3 гр. и
+
+    46 пех дивизии) Владимир Вол., войска 15—22 дни, парки 19 -23 дни.'
+  claim: 'XXV корпус; 5-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 15
+    - 22
+    unit: день мобилизации
+    applies_to: XXV корпус; 5-я армия; войска
+  - name: destination
+    value: Владимир-Волынский
+    unit: пункт
+    applies_to: XXV корпус; 5-я армия
+  - name: arrival_window
+    value:
+    - 19
+    - 23
+    unit: день мобилизации
+    applies_to: XXV корпус; 5-я армия; парки
+  - name: infantry_divisions
+    value:
+    - 3 гренадерская
+    - 46
+    unit: номер дивизии
+    applies_to: XXV корпус; 5-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-vii
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 'УП-й (13 и 34 пех. див.) Проскуров, войска 9—17 дни, пар­
+
+    ки и тылы 15—21 дни;'
+  claim: 'VII корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 9
+    - 17
+    unit: день мобилизации
+    applies_to: VII корпус; 3-я армия; войска
+  - name: destination
+    value: Проскуров
+    unit: пункт
+    applies_to: VII корпус; 3-я армия
+  - name: arrival_window
+    value:
+    - 15
+    - 21
+    unit: день мобилизации
+    applies_to: VII корпус; 3-я армия; парки
+  - name: arrival_window
+    value:
+    - 15
+    - 21
+    unit: день мобилизации
+    applies_to: VII корпус; 3-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 13
+    - 34
+    unit: номер дивизии
+    applies_to: VII корпус; 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-ix
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: '1Х-Й (5 и 42 пех див.) Дубно, Кремеиец, Кривив*     23),
+
+    войска 7—12 дни, парки и тылы 12 — 18 дни;'
+  claim: 'IX корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 7
+    - 12
+    unit: день мобилизации
+    applies_to: IX корпус; 3-я армия; войска
+  - name: destination
+    value: Дубно—Кременец—Кривин
+    unit: пункт
+    applies_to: IX корпус; 3-я армия
+  - name: arrival_window
+    value:
+    - 12
+    - 18
+    unit: день мобилизации
+    applies_to: IX корпус; 3-я армия; парки
+  - name: arrival_window
+    value:
+    - 12
+    - 18
+    unit: день мобилизации
+    applies_to: IX корпус; 3-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 5
+    - 42
+    unit: номер дивизии
+    applies_to: IX корпус; 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-x
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 'Х-й (9 и 31 пех. див.) Ше-
+
+    петовка, Славута, войска 11-18 дни, парки и тылы 12—21 дни;'
+  claim: 'X корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 11
+    - 18
+    unit: день мобилизации
+    applies_to: X корпус; 3-я армия; войска
+  - name: destination
+    value: Шепетовка—Славута
+    unit: пункт
+    applies_to: X корпус; 3-я армия
+  - name: arrival_window
+    value:
+    - 12
+    - 21
+    unit: день мобилизации
+    applies_to: X корпус; 3-я армия; парки
+  - name: arrival_window
+    value:
+    - 12
+    - 21
+    unit: день мобилизации
+    applies_to: X корпус; 3-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 9
+    - 31
+    unit: номер дивизии
+    applies_to: X корпус; 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xi
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: "Х1-Й (11 и\n32 пех. див.) Рудня, Почаевск, Дубно, войска 1 — 2 дни, парки и тылы 10—\n 12 дни;"
+  claim: 'XI корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 1
+    - 2
+    unit: день мобилизации
+    applies_to: XI корпус; 3-я армия; войска
+  - name: destination
+    value: Рудня—Почаевск—Дубно
+    unit: пункт
+    applies_to: XI корпус; 3-я армия
+  - name: arrival_window
+    value:
+    - 10
+    - 12
+    unit: день мобилизации
+    applies_to: XI корпус; 3-я армия; парки
+  - name: arrival_window
+    value:
+    - 10
+    - 12
+    unit: день мобилизации
+    applies_to: XI корпус; 3-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 11
+    - 32
+    unit: номер дивизии
+    applies_to: XI корпус; 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xii
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 'ХИ-й (Г2 и 19 пех. див., 3 и 4 стр. бриг), войска 1—9 дни. парки и
+
+    тылы 10—12 дни;'
+  claim: 'XII корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 1
+    - 9
+    unit: день мобилизации
+    applies_to: XII корпус; 3-я армия; войска
+  - name: destination
+    value: не указан в строке
+    unit: пункт
+    applies_to: XII корпус; 3-я армия
+  - name: arrival_window
+    value:
+    - 10
+    - 12
+    unit: день мобилизации
+    applies_to: XII корпус; 3-я армия; парки
+  - name: arrival_window
+    value:
+    - 10
+    - 12
+    unit: день мобилизации
+    applies_to: XII корпус; 3-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 12
+    - 19
+    unit: номер дивизии
+    applies_to: XII корпус; 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xxi
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 'ХХ1-Й (33 и 44 пех. див.), войска 7— 15 дни, кори, трансп.
+
+    16 день'
+  claim: 'XXI корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 7
+    - 15
+    unit: день мобилизации
+    applies_to: XXI корпус; 3-я армия; войска
+  - name: destination
+    value: не указан в строке
+    unit: пункт
+    applies_to: XXI корпус; 3-я армия
+  - name: infantry_divisions
+    value:
+    - 33
+    - 44
+    unit: номер дивизии
+    applies_to: XXI корпус; 3-я армия
+  - name: arrival_day
+    value: 16
+    unit: день мобилизации
+    applies_to: XXI корпус; корпусной транспорт
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xxiv
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 'ХХ1У-й (48 и 49 пех. див.) пункт высадки неизвестен, но входит в
+
+    Проскуровскую группу), сосредоточивается примерно в 20 -40 дни, пар­
+
+    ки 49 день;'
+  claim: 'XXIV корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 20
+    - 40
+    unit: день мобилизации
+    applies_to: XXIV корпус; 3-я армия; войска
+  - name: destination
+    value: Проскуровская группа; пункт высадки неизвестен
+    unit: пункт
+    applies_to: XXIV корпус; 3-я армия
+  - name: arrival_window
+    value:
+    - 49
+    - 49
+    unit: день мобилизации
+    applies_to: XXIV корпус; 3-я армия; парки
+  - name: infantry_divisions
+    value:
+    - 48
+    - 49
+    unit: номер дивизии
+    applies_to: XXIV корпус; 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: В источнике «примерно», пункт высадки неизвестен. Парки на 49-й день расходятся с общим итогом 40
+    дней на с. 266.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-caucasus3
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 111-й Кавказ. (21 и 52 пех. див.) Шспетовка, 29—40 дни.
+  claim: 'III Кавказский корпус; 3-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 29
+    - 40
+    unit: день мобилизации
+    applies_to: III Кавказский корпус; 3-я армия; войска
+  - name: destination
+    value: Шепетовка
+    unit: пункт
+    applies_to: III Кавказский корпус; 3-я армия
+  - name: infantry_divisions
+    value:
+    - 21
+    - 52
+    unit: номер дивизии
+    applies_to: III Кавказский корпус; 3-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-rifle4
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: '4 стр.
+
+    бригада Проскуров, войска 6 — 7 дни, парки 10 день.'
+  claim: '4-я стрелковая бригада: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 6
+    - 7
+    unit: день мобилизации
+    applies_to: 4-я стрелковая бригада; войска
+  - name: destination
+    value: Проскуров
+    unit: пункт
+    applies_to: 4-я стрелковая бригада
+  - name: arrival_window
+    value:
+    - 10
+    - 10
+    unit: день мобилизации
+    applies_to: 4-я стрелковая бригада; парки
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve55
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 55 Брест 17—28 дни
+  claim: '55-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 17
+    - 28
+    unit: день мобилизации
+    applies_to: 55-я пехотная дивизия; войска
+  - name: destination
+    value: Брест
+    unit: пункт
+    applies_to: 55-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve61
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: '61 Брест 22-26
+
+    дни'
+  claim: '61-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 22
+    - 26
+    unit: день мобилизации
+    applies_to: 61-я пехотная дивизия; войска
+  - name: destination
+    value: Брест
+    unit: пункт
+    applies_to: 61-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve70
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 70 Кобрин 15—20 дни
+  claim: '70-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 15
+    - 20
+    unit: день мобилизации
+    applies_to: 70-я пехотная дивизия; войска
+  - name: destination
+    value: Кобрин
+    unit: пункт
+    applies_to: 70-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve81
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 81 Кобрин, 23—32 дня, парки 38 день.
+  claim: '81-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 23
+    - 32
+    unit: день мобилизации
+    applies_to: 81-я пехотная дивизия; войска
+  - name: destination
+    value: Кобрин
+    unit: пункт
+    applies_to: 81-я пехотная дивизия
+  - name: arrival_window
+    value:
+    - 38
+    - 38
+    unit: день мобилизации
+    applies_to: 81-я пехотная дивизия; парки
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve60
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: '60 Полопное, войска 12—17
+
+    дни, парки 19 день'
+  claim: '60-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 12
+    - 17
+    unit: день мобилизации
+    applies_to: 60-я пехотная дивизия; войска
+  - name: destination
+    value: Полонное
+    unit: пункт
+    applies_to: 60-я пехотная дивизия
+  - name: arrival_window
+    value:
+    - 19
+    - 19
+    unit: день мобилизации
+    applies_to: 60-я пехотная дивизия; парки
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve65
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 65 Жмеринка 10—17 дни
+  claim: '65-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 10
+    - 17
+    unit: день мобилизации
+    applies_to: 65-я пехотная дивизия; войска
+  - name: destination
+    value: Жмеринка
+    unit: пункт
+    applies_to: 65-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve69
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 69 Ровно, 18—22 дни
+  claim: '69-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 18
+    - 22
+    unit: день мобилизации
+    applies_to: 69-я пехотная дивизия; войска
+  - name: destination
+    value: Ровно
+    unit: пункт
+    applies_to: 69-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve78
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 78-я Ровно 17—19 дни.
+  claim: '78-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 17
+    - 19
+    unit: день мобилизации
+    applies_to: 78-я пехотная дивизия; войска
+  - name: destination
+    value: Ровно
+    unit: пункт
+    applies_to: 78-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve53
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 53 Поневеж, 25—32 дни
+  claim: '53-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 25
+    - 32
+    unit: день мобилизации
+    applies_to: 53-я пехотная дивизия; войска
+  - name: destination
+    value: Поневеж
+    unit: пункт
+    applies_to: 53-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve54
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: "54 Радзивилишки,\n 14—28 дни"
+  claim: '54-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 14
+    - 28
+    unit: день мобилизации
+    applies_to: 54-я пехотная дивизия; войска
+  - name: destination
+    value: Радзивилишки
+    unit: пункт
+    applies_to: 54-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve56
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 56 Ковно, 13-20, а парки 24 дни
+  claim: '56-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 13
+    - 20
+    unit: день мобилизации
+    applies_to: 56-я пехотная дивизия; войска
+  - name: destination
+    value: Ковно
+    unit: пункт
+    applies_to: 56-я пехотная дивизия
+  - name: arrival_window
+    value:
+    - 24
+    - 24
+    unit: день мобилизации
+    applies_to: 56-я пехотная дивизия; парки
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve57
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 57 Олита, 24-31 дни
+  claim: '57-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 24
+    - 31
+    unit: день мобилизации
+    applies_to: 57-я пехотная дивизия; войска
+  - name: destination
+    value: Олита
+    unit: пункт
+    applies_to: 57-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve68
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 68 Рига, 17—21 дни
+  claim: '68-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 17
+    - 21
+    unit: день мобилизации
+    applies_to: 68-я пехотная дивизия; войска
+  - name: destination
+    value: Рига
+    unit: пункт
+    applies_to: 68-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve72
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 72 Ораны, 26—36 дни
+  claim: '72-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 26
+    - 36
+    unit: день мобилизации
+    applies_to: 72-я пехотная дивизия; войска
+  - name: destination
+    value: Ораны
+    unit: пункт
+    applies_to: 72-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve73
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 73 Ковно, 15 23 дни
+  claim: '73-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 15
+    - 23
+    unit: день мобилизации
+    applies_to: 73-я пехотная дивизия; войска
+  - name: destination
+    value: Ковно
+    unit: пункт
+    applies_to: 73-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve59
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: '259'
+  quote: 59-я Седлец, 22—26 дни
+  claim: '59-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 22
+    - 26
+    unit: день мобилизации
+    applies_to: 59-я пехотная дивизия; войска
+  - name: destination
+    value: Седлец
+    unit: пункт
+    applies_to: 59-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve76
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: '259'
+  quote: "76 Гродно, 18—\n 21 дни, парки 23 день"
+  claim: '76-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 18
+    - 21
+    unit: день мобилизации
+    applies_to: 76-я пехотная дивизия; войска
+  - name: destination
+    value: Гродно
+    unit: пункт
+    applies_to: 76-я пехотная дивизия
+  - name: arrival_window
+    value:
+    - 23
+    - 23
+    unit: день мобилизации
+    applies_to: 76-я пехотная дивизия; парки
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve77
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: '259'
+  quote: 77 Варшава, 34—40 дни
+  claim: '77-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 34
+    - 40
+    unit: день мобилизации
+    applies_to: 77-я пехотная дивизия; войска
+  - name: destination
+    value: Варшава
+    unit: пункт
+    applies_to: 77-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve79
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: '259'
+  quote: "79 Малкин, 18—22\n дни."
+  claim: '79-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 18
+    - 22
+    unit: день мобилизации
+    applies_to: 79-я пехотная дивизия; войска
+  - name: destination
+    value: Малкин
+    unit: пункт
+    applies_to: 79-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve84
+  src: zaionchkovsky1926
+  file_page: 258
+  printed: '262'
+  quote: 84 Красное Село, 26—36 дни.
+  claim: '84-я пехотная дивизия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 26
+    - 36
+    unit: день мобилизации
+    applies_to: 84-я пехотная дивизия; войска
+  - name: destination
+    value: Красное Село
+    unit: пункт
+    applies_to: 84-я пехотная дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve75
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 75 Брест (срок сосредоточения не известен)
+  claim: 75-я пд предназначалась в Брест; срок сосредоточения источник не сообщает.
+  values:
+  - name: destination
+    value: Брест
+    unit: пункт
+    applies_to: 75 пд
+  - name: arrival_window
+    value: null
+    unit: день мобилизации
+    applies_to: 75 пд
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Отсутствие срока прямо оговорено источником.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-reserve58
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: '58, 1 полк в Бердичев, 14 день и парки
+
+    18 день, остальные остаются в Житомире;'
+  claim: Один полк 58-й пд перевозится в Бердичев, остальные остаются в Житомире.
+  values:
+  - name: arrival_day
+    value: 14
+    unit: день мобилизации
+    applies_to: 58 пд; один полк в Бердичев
+  - name: arrival_day
+    value: 18
+    unit: день мобилизации
+    applies_to: парки этого потока
+  - name: stationary_location
+    value: Житомир
+    unit: пункт
+    applies_to: остальная 58 пд
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-guards
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 'Гвардейский корпус (1 и 2 гв. пех. див.) Ковно с 13 по 20
+
+    дни;'
+  claim: 'Гвардейский корпус; 1-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 13
+    - 20
+    unit: день мобилизации
+    applies_to: Гвардейский корпус; 1-я армия; войска
+  - name: destination
+    value: Ковно
+    unit: пункт
+    applies_to: Гвардейский корпус; 1-я армия
+  - name: infantry_divisions
+    value:
+    - 1 гвардейская
+    - 2 гвардейская
+    unit: номер дивизии
+    applies_to: Гвардейский корпус; 1-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-i
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 'I-й корп. (22 и 24 пех. див.) Ораны, войска с^П по 16, парки и
+
+    тыл. учреж. с 18 по 20 дни;'
+  claim: 'I корпус; 1-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 11
+    - 16
+    unit: день мобилизации
+    applies_to: I корпус; 1-я армия; войска
+  - name: destination
+    value: Ораны
+    unit: пункт
+    applies_to: I корпус; 1-я армия
+  - name: arrival_window
+    value:
+    - 18
+    - 20
+    unit: день мобилизации
+    applies_to: I корпус; 1-я армия; парки
+  - name: arrival_window
+    value:
+    - 18
+    - 20
+    unit: день мобилизации
+    applies_to: I корпус; 1-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 22
+    - 24
+    unit: номер дивизии
+    applies_to: I корпус; 1-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Начало окна OCR «с^П» интерпретировано как 11; требуется скан.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-iii
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 'ill-й корпус (25 и 27 пех. див. и 5 стр. бриг.)
+
+    Симно, Ораны, Олита, на 13 и 18 дни;'
+  claim: 'III корпус; 1-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 13
+    - 18
+    unit: день мобилизации
+    applies_to: III корпус; 1-я армия; войска
+  - name: destination
+    value: Симно—Ораны—Олита
+    unit: пункт
+    applies_to: III корпус; 1-я армия
+  - name: infantry_divisions
+    value:
+    - 25
+    - 27
+    unit: номер дивизии
+    applies_to: III корпус; 1-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: «на 13 и 18 дни» интерпретировано как границы окна; в составе также 5-я стрелковая бригада. Проверить
+    распределение сроков по пунктам.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-iv
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: '%1\7-й корпус (30 и 40 пех. див.)
+
+    Друскеники, войска на 7—12 дни, парки и тылы 11 — 14 дни.'
+  claim: 'IV корпус; 1-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 7
+    - 12
+    unit: день мобилизации
+    applies_to: IV корпус; 1-я армия; войска
+  - name: destination
+    value: Друскеники
+    unit: пункт
+    applies_to: IV корпус; 1-я армия
+  - name: arrival_window
+    value:
+    - 11
+    - 14
+    unit: день мобилизации
+    applies_to: IV корпус; 1-я армия; парки
+  - name: arrival_window
+    value:
+    - 11
+    - 14
+    unit: день мобилизации
+    applies_to: IV корпус; 1-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 30
+    - 40
+    unit: номер дивизии
+    applies_to: IV корпус; 1-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Номер корпуса OCR искажён, установлен по составу армии и дивизиям.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-ii
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: 'П-й (26 и 43 пех. див.) Ново-Каменная и Августов 10—11
+
+    дни;'
+  claim: 'II корпус; 2-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 10
+    - 11
+    unit: день мобилизации
+    applies_to: II корпус; 2-я армия; войска
+  - name: destination
+    value: Ново-Каменная—Августов
+    unit: пункт
+    applies_to: II корпус; 2-я армия
+  - name: infantry_divisions
+    value:
+    - 26
+    - 43
+    unit: номер дивизии
+    applies_to: II корпус; 2-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-vi
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: VI-й (4 и 16 пех. див.) Старосельцы, Белосток, Кнышин 1—9 дни;
+  claim: 'VI корпус; 2-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 1
+    - 9
+    unit: день мобилизации
+    applies_to: VI корпус; 2-я армия; войска
+  - name: destination
+    value: Старосельцы—Белосток—Кнышин
+    unit: пункт
+    applies_to: VI корпус; 2-я армия
+  - name: infantry_divisions
+    value:
+    - 4
+    - 16
+    unit: номер дивизии
+    applies_to: VI корпус; 2-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xiii
+  src: zaionchkovsky1926
+  file_page: 254
+  printed: '258'
+  quote: ХП1-Й (1 и 36 пех. див.) Старосельцы, Соколка 10—13, а парки и тылы 14—19
+  claim: 'XIII корпус; 2-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 10
+    - 13
+    unit: день мобилизации
+    applies_to: XIII корпус; 2-я армия; войска
+  - name: destination
+    value: Старосельцы—Соколка
+    unit: пункт
+    applies_to: XIII корпус; 2-я армия
+  - name: arrival_window
+    value:
+    - 14
+    - 19
+    unit: день мобилизации
+    applies_to: XIII корпус; 2-я армия; парки
+  - name: arrival_window
+    value:
+    - 14
+    - 19
+    unit: день мобилизации
+    applies_to: XIII корпус; 2-я армия; тылы
+  - name: infantry_divisions
+    value:
+    - 1
+    - 36
+    unit: номер дивизии
+    applies_to: XIII корпус; 2-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xv
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: '259'
+  quote: "), Малкин 1 — 11 дни; ХХШ-й (3 гв.\n  дни, ХУ-й (6 и 8 пех. дин.) Чижев, Шепстово1*\n и 2 пех. див.) Старосельцы,\
+    \ Белосток, 3 гв, див. 7—10 дни; 2 пех. див.\n н Повогеоргиевске с 1 дня мобилизации. 1 стр. бриг, не перевозится."
+  claim: 'XV корпус; 2-я армия: плановые пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 1
+    - 11
+    unit: день мобилизации
+    applies_to: XV корпус; 2-я армия; войска
+  - name: destination
+    value: Чижев—Шепстово—Малкин
+    unit: пункт
+    applies_to: XV корпус; 2-я армия
+  - name: infantry_divisions
+    value:
+    - 6
+    - 8
+    unit: номер дивизии
+    applies_to: XV корпус; 2-я армия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: 'OCR переставил части строк: Малкин предшествует имени XV. Окно 1–11 и распределение Чижев—Шепстово—Малкин
+    требуют проверки скана; автор отмечает отсутствие «Шепетово» на карте.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xxiii
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: '259'
+  quote: "ХХШ-й (3 гв.\n  дни, ХУ-й (6 и 8 пех. дин.) Чижев, Шепстово1*\n и 2 пех. див.) Старосельцы, Белосток,\
+    \ 3 гв, див. 7—10 дни; 2 пех. див.\n н Повогеоргиевске с 1 дня мобилизации."
+  claim: 'XXIII корпус: 3-я гвардейская дивизия на 7–10-й дни; 2-я пд в Новогеоргиевске с первого дня.'
+  values:
+  - name: arrival_window
+    value:
+    - 7
+    - 10
+    unit: день мобилизации
+    applies_to: 3 гв. пд; Старосельцы—Белосток
+  - name: present_from
+    value: 1
+    unit: день мобилизации
+    applies_to: 2 пд; Новогеоргиевск
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Текстовый слой; скан не проверен. Плановые сроки не являются фактическими датами прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-formation77
+  src: zaionchkovsky1926
+  file_page: 106
+  printed: '110'
+  quote: "71-я в Екатеринославле, 74-я в Петербурге, 75-я в Бресте,\n 76-я в Бобруйске, 77-я в Казани, 78-я в Киеве,\
+    \ 79-я в Кур­\n ске, 80-я в Пензе, 81-я в Ярославе, 82-я в Саратове, 83-я в\n Оренбурге и Самаре и 84-я в Вятке\
+    \ и Перми."
+  claim: '77-я второочередная пд формируется в пределах КВО: Казань.'
+  values:
+  - name: division_number
+    value: 77
+    unit: номер дивизии
+    applies_to: второочередная пехота КВО
+  - name: formation_location
+    value: Казань
+    unit: пункт
+    applies_to: 77 пд
+  kind: plan
+  plan_version: Дислокация и формирования после реорганизации 1910 года
+  uncertainty: КВО установлен по перечисленным городам; место формирования не равно станции посадки или высадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-formation80
+  src: zaionchkovsky1926
+  file_page: 106
+  printed: '110'
+  quote: "71-я в Екатеринославле, 74-я в Петербурге, 75-я в Бресте,\n 76-я в Бобруйске, 77-я в Казани, 78-я в Киеве,\
+    \ 79-я в Кур­\n ске, 80-я в Пензе, 81-я в Ярославе, 82-я в Саратове, 83-я в\n Оренбурге и Самаре и 84-я в Вятке\
+    \ и Перми."
+  claim: '80-я второочередная пд формируется в пределах КВО: Пенза.'
+  values:
+  - name: division_number
+    value: 80
+    unit: номер дивизии
+    applies_to: второочередная пехота КВО
+  - name: formation_location
+    value: Пенза
+    unit: пункт
+    applies_to: 80 пд
+  kind: plan
+  plan_version: Дислокация и формирования после реорганизации 1910 года
+  uncertainty: КВО установлен по перечисленным городам; место формирования не равно станции посадки или высадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-formation82
+  src: zaionchkovsky1926
+  file_page: 106
+  printed: '110'
+  quote: "71-я в Екатеринославле, 74-я в Петербурге, 75-я в Бресте,\n 76-я в Бобруйске, 77-я в Казани, 78-я в Киеве,\
+    \ 79-я в Кур­\n ске, 80-я в Пензе, 81-я в Ярославе, 82-я в Саратове, 83-я в\n Оренбурге и Самаре и 84-я в Вятке\
+    \ и Перми."
+  claim: '82-я второочередная пд формируется в пределах КВО: Саратов.'
+  values:
+  - name: division_number
+    value: 82
+    unit: номер дивизии
+    applies_to: второочередная пехота КВО
+  - name: formation_location
+    value: Саратов
+    unit: пункт
+    applies_to: 82 пд
+  kind: plan
+  plan_version: Дислокация и формирования после реорганизации 1910 года
+  uncertainty: КВО установлен по перечисленным городам; место формирования не равно станции посадки или высадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-formation83
+  src: zaionchkovsky1926
+  file_page: 106
+  printed: '110'
+  quote: "71-я в Екатеринославле, 74-я в Петербурге, 75-я в Бресте,\n 76-я в Бобруйске, 77-я в Казани, 78-я в Киеве,\
+    \ 79-я в Кур­\n ске, 80-я в Пензе, 81-я в Ярославе, 82-я в Саратове, 83-я в\n Оренбурге и Самаре и 84-я в Вятке\
+    \ и Перми."
+  claim: '83-я второочередная пд формируется в пределах КВО: Оренбург и Самара.'
+  values:
+  - name: division_number
+    value: 83
+    unit: номер дивизии
+    applies_to: второочередная пехота КВО
+  - name: formation_location
+    value: Оренбург и Самара
+    unit: пункт
+    applies_to: 83 пд
+  kind: plan
+  plan_version: Дислокация и формирования после реорганизации 1910 года
+  uncertainty: КВО установлен по перечисленным городам; место формирования не равно станции посадки или высадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-formation84
+  src: zaionchkovsky1926
+  file_page: 106
+  printed: '110'
+  quote: "71-я в Екатеринославле, 74-я в Петербурге, 75-я в Бресте,\n 76-я в Бобруйске, 77-я в Казани, 78-я в Киеве,\
+    \ 79-я в Кур­\n ске, 80-я в Пензе, 81-я в Ярославе, 82-я в Саратове, 83-я в\n Оренбурге и Самаре и 84-я в Вятке\
+    \ и Перми."
+  claim: '84-я второочередная пд формируется в пределах КВО: Вятка и Пермь.'
+  values:
+  - name: division_number
+    value: 84
+    unit: номер дивизии
+    applies_to: второочередная пехота КВО
+  - name: formation_location
+    value: Вятка и Пермь
+    unit: пункт
+    applies_to: 84 пд
+  kind: plan
+  plan_version: Дислокация и формирования после реорганизации 1910 года
+  uncertainty: КВО установлен по перечисленным городам; место формирования не равно станции посадки или высадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-quartersXVI
+  src: zaionchkovsky1926
+  file_page: 104
+  printed: '108'
+  quote: 'XVI корпус (3 див.) Ка-
+
+    зань-Симбирск-Саратов-Пенза-Царицын'
+  claim: 'XVI корпус: район мирного квартирования.'
+  values:
+  - name: quarters
+    value:
+    - Казань
+    - Симбирск
+    - Саратов
+    - Пенза
+    - Царицын
+    unit: пункт
+    applies_to: XVI корпус
+  kind: fact
+  uncertainty: Это перечень гарнизонов, не распределение полков по станциям посадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-quartersXXIV
+  src: zaionchkovsky1926
+  file_page: 104
+  printed: '108'
+  quote: 'XXIV (2 див.)
+
+    Самара-Уфа-Оренбург-Вятка'
+  claim: 'XXIV корпус: район мирного квартирования.'
+  values:
+  - name: quarters
+    value:
+    - Самара
+    - Уфа
+    - Оренбург
+    - Вятка
+    unit: пункт
+    applies_to: XXIV корпус
+  kind: fact
+  uncertainty: Это перечень гарнизонов, не распределение полков по станциям посадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load41
+  src: zaionchkovsky1926
+  file_page: 354
+  printed: '358'
+  quote: 41 пех. див..........................                    Казань        Молодечно
+  claim: '41 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Казань
+    unit: пункт
+    applies_to: 41 пд
+  - name: unloading_location
+    value: Молодечно
+    unit: пункт
+    applies_to: 41 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load45
+  src: zaionchkovsky1926
+  file_page: 354
+  printed: '358'
+  quote: 45     ,            „          .     .       .       .   Пенза         Молодечно
+  claim: '45 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Пенза
+    unit: пункт
+    applies_to: 45 пд
+  - name: unloading_location
+    value: Молодечно
+    unit: пункт
+    applies_to: 45 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load48
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 48 пех. див..........................                   Самара        Свепцяны
+  claim: '48 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Самара
+    unit: пункт
+    applies_to: 48 пд
+  - name: unloading_location
+    value: Свенцяны
+    unit: пункт
+    applies_to: 48 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load49
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 49.......................................               Пермь         Свенцяны
+  claim: '49 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Пермь
+    unit: пункт
+    applies_to: 49 пд
+  - name: unloading_location
+    value: Свенцяны
+    unit: пункт
+    applies_to: 49 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load47
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 47        .     „           ....                     Царицын       Вильно
+  claim: '47 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Царицын
+    unit: пункт
+    applies_to: 47 пд
+  - name: unloading_location
+    value: Вильно
+    unit: пункт
+    applies_to: 47 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load21
+  src: zaionchkovsky1926
+  file_page: 354
+  printed: '358'
+  quote: 21 пех. див.........................                     Владикавказ   С лаву та
+  claim: '21 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Владикавказ
+    unit: пункт
+    applies_to: 21 пд
+  - name: unloading_location
+    value: Славута
+    unit: пункт
+    applies_to: 21 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load52
+  src: zaionchkovsky1926
+  file_page: 354
+  printed: '358'
+  quote: 52......................................                 Т.-Х.-Шура     Шепетовка Шепетовка
+  claim: '52 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Темир-Хан-Шура
+    unit: пункт
+    applies_to: 52 пд
+  - name: unloading_location
+    value: Шепетовка
+    unit: пункт
+    applies_to: 52 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-loadgren1
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 1 грен, дивизия                   .       .            Москва         Лида
+  claim: '1 гренадерская дивизия: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Москва
+    unit: пункт
+    applies_to: 1 гренадерская дивизия
+  - name: unloading_location
+    value: Лида
+    unit: пункт
+    applies_to: 1 гренадерская дивизия
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load7
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 7        пех. див..........................             Воронеж        Барановичи
+  claim: '7 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Воронеж
+    unit: пункт
+    applies_to: 7 пд
+  - name: unloading_location
+    value: Барановичи
+    unit: пункт
+    applies_to: 7 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load10
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: ю........................................               И. Новгород Барановичи
+  claim: '10 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Нижний Новгород
+    unit: пункт
+    applies_to: 10 пд
+  - name: unloading_location
+    value: Барановичи
+    unit: пункт
+    applies_to: 10 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load3
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 3        пех. див..........................             Калуга         Волковыск
+  claim: '3 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Калуга
+    unit: пункт
+    applies_to: 3 пд
+  - name: unloading_location
+    value: Волковыск
+    unit: пункт
+    applies_to: 3 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load35
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 35        „        „         ....                       Рязань         Волковыск
+  claim: '35 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Рязань
+    unit: пункт
+    applies_to: 35 пд
+  - name: unloading_location
+    value: Волковыск
+    unit: пункт
+    applies_to: 35 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-load46
+  src: zaionchkovsky1926
+  file_page: 355
+  printed: '359'
+  quote: 46 пех. див..........................                   Ярославль     Барановичи
+  claim: '46 пд: пункты посадки и высадки в наряде 1909 года.'
+  values:
+  - name: loading_location
+    value: Ярославль
+    unit: пункт
+    applies_to: 46 пд
+  - name: unloading_location
+    value: Барановичи
+    unit: пункт
+    applies_to: 46 пд
+  kind: plan
+  plan_version: моб. расписание 1910 года; приложение № 3, наряд составлен в 1909 году
+  uncertainty: 'Ранняя редакция: приложение № 3, наряд 1909 года к расписанию 1910. Высадку нельзя подставлять в
+    вариант А 1912/1914. Цитата — строка таблицы; графы посадки и высадки установлены по заголовку страницы. OCR
+    сохранён; скан не проверен.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-route1
+  src: ushakov1928
+  file_page: 103
+  printed: '97'
+  quote: '1) Петербург—
+
+    Двинск—Ландварово —Гродно (для 1 армии)'
+  claim: 'Назначение магистрали для подвоза: 1-я армия.'
+  values:
+  - name: supply_route
+    value: Петербург—Двинск—Ландварово—Гродно
+    unit: линия
+    applies_to: 1-я армия
+  kind: plan
+  plan_version: моб. расписание 1910 года, изложение Ушакова
+  uncertainty: Назначение на уровне армии; не сквозной маршрут каждого корпуса от места посадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-route2
+  src: ushakov1928
+  file_page: 103
+  printed: '97'
+  quote: '2) Бологое-Седлецкой,
+
+    т. е. части Николаевской, Полесской и Привислинских ж. д. (для
+
+    2 армии)'
+  claim: 'Назначение магистрали для подвоза: 2-я армия.'
+  values:
+  - name: supply_route
+    value: Бологое—Седлец
+    unit: линия
+    applies_to: 2-я армия
+  kind: plan
+  plan_version: моб. расписание 1910 года, изложение Ушакова
+  uncertainty: Назначение на уровне армии; не сквозной маршрут каждого корпуса от места посадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-route4
+  src: ushakov1928
+  file_page: 103
+  printed: '97'
+  quote: 3) Александровский, от Москвы до Бреста (для 4 армии)
+  claim: 'Назначение магистрали для подвоза: 4-я армия.'
+  values:
+  - name: supply_route
+    value: Москва—Брест
+    unit: линия
+    applies_to: 4-я армия
+  kind: plan
+  plan_version: моб. расписание 1910 года, изложение Ушакова
+  uncertainty: Назначение на уровне армии; не сквозной маршрут каждого корпуса от места посадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-route5
+  src: ushakov1928
+  file_page: 103
+  printed: '97'
+  quote: 4) магистрали Полесских ж. д. Брянск—Брест (для 5 армии)
+  claim: 'Назначение магистрали для подвоза: 5-я армия.'
+  values:
+  - name: supply_route
+    value: Брянск—Брест
+    unit: линия
+    applies_to: 5-я армия
+  kind: plan
+  plan_version: моб. расписание 1910 года, изложение Ушакова
+  uncertainty: Назначение на уровне армии; не сквозной маршрут каждого корпуса от места посадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-route38
+  src: ushakov1928
+  file_page: 103
+  printed: '97'
+  quote: '5) участ-
+
+    ков Юго-Западных ж. д. Киев—Казатин—      Ровно и Черкассы—Вап-
+
+    нярка— Жмеринка—Проскуров (для 3 и 8 армии)'
+  claim: 'Назначение магистрали для подвоза: 3-я и 8-я армия.'
+  values:
+  - name: supply_route
+    value: Киев—Казатин—Ровно; Черкассы—Вапнярка—Жмеринка—Проскуров
+    unit: линия
+    applies_to: 3-я и 8-я армия
+  kind: plan
+  plan_version: моб. расписание 1910 года, изложение Ушакова
+  uncertainty: Назначение на уровне армии; не сквозной маршрут каждого корпуса от места посадки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadЧижев
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Чижев.'
+  values:
+  - name: unloading_capacity
+    value: 10
+    unit: поезд/сут
+    applies_to: Чижев
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadЛюбартов
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Любартов.'
+  values:
+  - name: unloading_capacity
+    value: 6
+    unit: поезд/сут
+    applies_to: Любартов
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadНаленчов
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Наленчов.'
+  values:
+  - name: unloading_capacity
+    value: 10
+    unit: поезд/сут
+    applies_to: Наленчов
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadМинковицы
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Минковицы.'
+  values:
+  - name: unloading_capacity
+    value: 6
+    unit: поезд/сут
+    applies_to: Минковицы
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadТравники
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Травники.'
+  values:
+  - name: unloading_capacity
+    value: 10
+    unit: поезд/сут
+    applies_to: Травники
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadМациов
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Мациов.'
+  values:
+  - name: unloading_capacity
+    value: 8
+    unit: поезд/сут
+    applies_to: Мациов
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadРеиовец
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Реиовец.'
+  values:
+  - name: unloading_capacity
+    value: 12
+    unit: поезд/сут
+    applies_to: Реиовец
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unloadМалкин
+  src: ushakov1928
+  file_page: 61
+  printed: '55'
+  quote: 'станции Чижев, Любартов, Наленчов, Минковицы, Травники и Ма-
+
+    циов не смогут выполнить предназначенную им работу. Вслед-
+
+    ствие неприспособленности станций Травники, Любартов и Чижев
+
+    с них было бы крайне желательно перенести работу соответ-
+
+    ственно на ст. Реиовец (17,5 км от ст. Травники), способную
+
+    к выгрузке 12 поездов в сутки, на ст. Быстрице (10 км от Лю-
+
+    бартова), оборудованную двумя платформами, и на ст. Малкин
+
+    (23 км от Чижева), способную к выгрузке 24 поездов в сутки.
+
+    Ныне указанные станции могут выполнить следующую работу
+
+    по выгрузке: Чижев —10 п. в сутки, Любартов   —6, Наленчов—
+
+    10, Минковицы —6, Травники —10, Мациов— 8“.'
+  claim: 'Суточная возможность выгрузки: станция Малкин.'
+  values:
+  - name: unloading_capacity
+    value: 24
+    unit: поезд/сут
+    applies_to: Малкин
+  kind: fact
+  secondary: Секретное сношение от 16/\Т 1914 г. № 2223. В. И. Арх., д. № 126665.
+  uncertainty: Оценка за месяц до войны; не выполненная выгрузка. Реиовец и Малкин предложены как замена непригодных
+    станций.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-brest
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Белосток—Брест—Холм.'
+  values:
+  - name: capacity
+    value: 42
+    unit: пар/сут
+    applies_to: Белосток—Брест—Холм
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-ostrolenka
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Остроленка—Тлущ—Пилява.'
+  values:
+  - name: capacity
+    value: 25
+    unit: пар/сут
+    applies_to: Остроленка—Тлущ—Пилява
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-pilava
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Пилява—Ивангород.'
+  values:
+  - name: capacity
+    value: 18
+    unit: пар/сут
+    applies_to: Пилява—Ивангород
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-ivangorod
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Ивангород—Люблин.'
+  values:
+  - name: capacity
+    value: 21
+    unit: пар/сут
+    applies_to: Ивангород—Люблин
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-lukov
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Луков—Люблин.'
+  values:
+  - name: capacity
+    value: 45
+    unit: пар/сут
+    applies_to: Луков—Люблин
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-siedlec
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Седлец—Луков.'
+  values:
+  - name: capacity
+    value: 50
+    unit: пар/сут
+    applies_to: Седлец—Луков
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-malkin
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Малкин—Седлец.'
+  values:
+  - name: capacity
+    value: 42
+    unit: пар/сут
+    applies_to: Малкин—Седлец
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-ostromalkin
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Остроленка—Малкин.'
+  values:
+  - name: capacity
+    value: 21
+    unit: пар/сут
+    applies_to: Остроленка—Малкин
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-vilna
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Вильно—Барановичи.'
+  values:
+  - name: capacity
+    value: 21
+    unit: пар/сут
+    applies_to: Вильно—Барановичи
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-baranovichi
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Барановичи—Лунинец.'
+  values:
+  - name: capacity
+    value: 22
+    unit: пар/сут
+    applies_to: Барановичи—Лунинец
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cap-rovno
+  src: ushakov1928
+  file_page: 66
+  printed: '60'
+  quote: "Строились       в качестве         рокадных     и должны       были быть тако-\nвыми       первые    три\
+    \ линии,        из которых       самой   сильной   была двух-\nколейная      магистраль        Белосток\n  \
+    \                                  — Брест — Холм                  Привисл.   ж. д.,\nобладавшая пропускной\
+    \ способностью (по графику военного вре-\nмени) в 42 пары. Значительно слабее были две первых линии:\nлиния\
+    \ Остроленка — Тлущ — Пилява должна была пропускать по\nзаданию      25 пар,    далее     же     на   участке\
+    \ Пилява\n                                                         — Ивангород             эта\nпропускная способность\
+    \ падала уже до 18 п., а от Ивангорода\nдо Люблина снова повышалась до 21 пары; участок Остроленка-—\nМалкин\
+    \ — Седлец — Луков — Люблин был сильнее: 21 пара на уч.\nОстроленка — Малкин, а далее 42 пары до Седлеца, 50\
+    \ пар между\nСедлецом и Луковым и 45 пар от Лукова до Люблина (от Мал-\nкина    до Люблина          2 колеи).\
+    \    !\n   Пестрота заданий по отдельным участкам ж. д., даже соста-\nвлявшим одну магистраль одного направления,\
+    \ в значительной\nстепени понижала качества их, заставляя равняться по участку с\nменьшей пропускной способностью,\
+    \ осложняя все расчеты, хо-\nзяйство и т. д. Эта особенность относится ко всем без исключе-\nния русским железнодорожным\
+    \ магистралям.\n    Что касается четвертой рокадной линии Вильна  — Лунинец —\nРовно, то пропускная способность\
+    \ ее по участкам была: 21 пара\nот Вильны до Барановичи, 22 пары от Барановичей до Лунинца\nи 20-19 от Лунинца\
+    \ до Ровно."
+  claim: 'Задание военного графика: Лунинец—Ровно.'
+  values:
+  - name: capacity
+    value:
+    - 20
+    - 19
+    unit: пар/сут
+    applies_to: Лунинец—Ровно
+  kind: plan
+  plan_version: задания военного времени до 1914 года
+  uncertainty: Плановая пропускная способность; для записи 20–19 смысл двух значений не установлен, это не усреднение.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-train40
+  src: ushakov1928
+  file_page: 60
+  printed: '54'
+  quote: "По „расчетам 1910 г. на перевозки“ воинских частей, воинские поезда были\n40 -вагонного состава, а до\
+    \ того\n                              — 35."
+  claim: Расчёты 1910 года принимают воинский поезд в 40 вагонов, ранее 35.
+  values:
+  - name: train_length
+    value: 40
+    unit: вагон/поезд
+    applies_to: воинские части; расчёты 1910
+  - name: train_length
+    value: 35
+    unit: вагон/поезд
+    applies_to: предыдущие расчёты
+  kind: norm
+  uncertainty: Не смешивать с длиной станционных путей на 50 вагонов.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-station50
+  src: ushakov1928
+  file_page: 58
+  printed: '52'
+  quote: 'Станционные устройства отве-
+
+    чали условиям пропуска и одновременной стоянки поездов 50-ва-
+
+    гонного состава, с достаточным числом разъездных путей.'
+  claim: Станционные пути магистралей полевой сети рассчитаны на 50-вагонные составы.
+  values:
+  - name: station_train_length
+    value: 50
+    unit: вагон/поезд
+    applies_to: пути магистралей полевой сети
+  kind: fact
+  uncertainty: Техническая вместимость путей, не норма воинского эшелона.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-speed
+  src: ushakov1928
+  file_page: 90
+  printed: '84'
+  quote: 'Последним фактором, имевшим значение в оценке состояния
+
+    сети в военном отношении, была скорость воинских поездов,
+
+    которая, как показал опыт мирного времени, не превышала
+
+    16 —17 км в час, что давало около 265 —325 км пробега воин-
+
+    ского поезда в сутки в наилучшем случае.'
+  claim: Ушаков даёт скорость и суточный пробег воинских поездов по мирному опыту.
+  values:
+  - name: speed
+    value:
+    - 16
+    - 17
+    unit: км/ч
+    applies_to: воинский поезд
+  - name: daily_distance
+    value:
+    - 265
+    - 325
+    unit: км/сут
+    applies_to: воинский поезд, наилучший случай
+  kind: norm
+  uncertainty: Мирный опыт, верхняя практическая оценка; не гарантированный пробег во время войны.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-braking
+  src: ushakov1928
+  file_page: 91
+  printed: '85'
+  quote: 'По дей-
+
+    ствовавшим правилам, воинским поездам назначалась такая ско-
+
+    рость, при которой поезд мог быть остановлен ручными тормо-
+
+    зами на протяжении 533 м. Это условие заставляло уменьшать
+
+    скорость хода тем более, чем круче был уклон.'
+  claim: Назначаемая скорость должна позволять остановку ручными тормозами на 533 м.
+  values:
+  - name: stopping_distance
+    value: 533
+    unit: м
+    applies_to: воинский поезд, ручные тормоза
+  kind: norm
+  uncertainty: Скорость зависит от уклона, единой скорости из правила не вывести.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-transfer4
+  src: ushakov1928
+  file_page: 90
+  printed: '84'
+  quote: 'Для выполнения перевозок по сосредоточению железнодорож-
+
+    ная сеть полевого управления была усилена по плану № 19 за
+
+    счет дорог тыла 725 паровозами! и 21 тыс. вагонов. Срок пере-
+
+    дачи был доведен до 4 суток.'
+  claim: Четыре суток по № 19 — срок передачи подвижного состава из тыла на полевые дороги.
+  values:
+  - name: transfer_days
+    value: 4
+    unit: сут
+    applies_to: подвижной состав тыл→полевые дороги
+  - name: locomotives
+    value: 725
+    unit: паровоз
+    applies_to: передача
+  - name: wagons
+    value: 21000
+    unit: вагон
+    applies_to: передача
+  kind: plan
+  plan_version: моб. расп. № 19
+  uncertainty: Это не срок перевозки корпуса или всего сосредоточения.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-project4
+  src: ushakov1928
+  file_page: 117
+  printed: '111'
+  quote: 'В своих соображениях о развитии ж. д. Упвосо ставило бли-
+
+    жайшей      задачей     такое    переустройство       сети, при котором пере-
+
+    возки    по сосредоточению, независимо               от сроков боевой готов-
+
+    ности частей войск, могли быть закончены                  в определенный срок:
+
+    после окончания мобилизации.                Таким    сроком     Упвосо полагало
+
+    установить 4 дня.'
+  claim: Упвосо предлагало завершать перевозки через четыре дня после окончания мобилизации.
+  values:
+  - name: post_mobilization_transport_days
+    value: 4
+    unit: сут
+    applies_to: проект переустройства сети
+  kind: counterfactual
+  plan_version: программа усиления сети; подготовка № 20
+  uncertainty: Целевой срок проекта, не универсальное действующее правило № 19.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-corps150
+  src: ushakov1928
+  file_page: 77
+  printed: '71'
+  quote: 'Расчеты   штатных     частей войск       по составу военного        времени
+
+    на поезда, финляндской ж. д., вследствие меньшего состава по-
+
+    следних, отличались от принятых для общей сети: напр., армей-
+
+    ский корпус, переброшенный к Петербургу в числе 150 эшелонов
+
+    для следования в пределы Финляндии к Гельсингфорсу, даль-
+
+    нейший свой путь должен был продолжать в 200 эшелонах, а
+
+    если бы ему пришлось свернуть на одну из дорог „легкой по-
+
+    стройки“, то—в      300 эшелонах        и более или       следовать    походным
+
+    порядком.'
+  claim: 'Пример расчёта корпуса: 150 эшелонов на общей сети, 200 в Финляндии до Гельсингфорса, 300 и более на лёгких
+    дорогах.'
+  values:
+  - name: echelons
+    value: 150
+    unit: эшелон/корпус
+    applies_to: общая сеть; пример автора
+  - name: echelons
+    value: 200
+    unit: эшелон/корпус
+    applies_to: Финляндия, до Гельсингфорса
+  - name: echelons_min
+    value: 300
+    unit: эшелон/корпус
+    applies_to: финляндские дороги лёгкой постройки
+  kind: norm
+  uncertainty: Иллюстрация; универсальность 150 для всех корпусов и включение конкретных парков/тылов не установлены.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-unload7
+  src: ushakov1928
+  file_page: 117
+  printed: '111'
+  quote: "Говоря о плохом оборудовании пунктов высадок, отмечалась\nмалочисленность их, что было справедливо; напр.,\
+    \ высадка эше-\nлонов 4-й и 5-й армий производилась всего в 7 пунктах, * удален-\nных друг от друга от 2 до\
+    \ 4 переходов.\n    Ясно, что такая малочисленность высадочных станций услож-\nняла развертывание: некоторым\
+    \ корпусам после высадки прихо-\nдилось выполнять недельные марши, чтоб попасть в пункты\nразвертывания."
+  claim: Семь пунктов высадки 4-й и 5-й армий увеличивали последующий марш.
+  values:
+  - name: unloading_points
+    value: 7
+    unit: пункт
+    applies_to: 4-я и 5-я армии
+  - name: separation
+    value:
+    - 2
+    - 4
+    unit: переход
+    applies_to: между пунктами
+  - name: post_unload_march
+    value: 7
+    unit: сут, приблизительно
+    applies_to: некоторые корпуса
+  kind: plan
+  uncertainty: Недельные марши относятся к некоторым корпусам, без названий; семь пунктов перечислены в сноске.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-shortcut32
+  src: ushakov1928
+  file_page: 44
+  printed: '38'
+  quote: 'Магистраль
+
+    Москва  — Рязань — Сызрань была короче направления Москва—
+
+    Рязань  — Ряжск — Сызрань на 32 км, что давало ей небольшое
+
+    преимущество, сокращая пробег сибирских эшелонов и грузов.'
+  claim: Москва—Рязань—Сызрань короче пути через Ряжск на 32 км.
+  values:
+  - name: distance_saving
+    value: 32
+    unit: км
+    applies_to: Москва—Рязань—Сызрань против пути через Ряжск
+  kind: fact
+  uncertainty: Текстовый слой; скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-batraki3
+  src: ushakov1928
+  file_page: 45
+  printed: '39'
+  quote: "Еще в 1903 г. по требованию Упвосо были отпущены сред-\nства на укладку второй колеи между станциями Сызрань\
+    \ и Бат-\nраки, на развитие станции Батраки Самаро-Златоустовской ж. д.\n(являвшейся узловой станцией 3 магистралей)\
+    \ и станций Тулы и\nКалуги Сызрано-Вяземской ж. д. Работы эти были выполнены,\nно влияние их на пропускную способность\
+    \ упомянутых 4 маги-\nстралей было незначительно.\n   Годы     русско-японской     войны    и    последующего\
+    \          оскудения\nказначейства не позволяли приступить к дальнейшему улучше-\nнию ж. д. Только в 1912 г.?\
+    \ Упвосо потребовало: 1) укладки\nвторой колеи на Сызрано-Вяземской дороге; 2) усиления до пре-\nдела пропускной\
+    \ способности участка Казань — Рузаевка — Рязань\n    1 После чего на одной только Сызрано-Вяземской    ж. д.\
+    \ находилось     свыше\n100 эшелонов частей ХУ и ХУ] корпусов.\n    ° В. И. Арх., д. № 129093, папка № 42."
+  claim: Батраки — узел трёх магистралей; вторую колею Сызрань—Батраки и развитие узла выполнили по средствам 1903
+    года.
+  values:
+  - name: junction_lines
+    value: 3
+    unit: магистраль
+    applies_to: Батраки
+  - name: tracks
+    value: 2
+    unit: колея
+    applies_to: Сызрань—Батраки
+  kind: fact
+  uncertainty: 1903 — отпуск средств, не дата окончания работ. Конец абзаца переходит на следующую страницу; точная
+    емкость узла не названа.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-kazan-unavailable
+  src: ushakov1928
+  file_page: 44
+  printed: '38'
+  quote: 'К сожалению, ни участок Арзамас      — Шихраны, законченный ностройкой
+
+    в 1914 г., ни Казанбургская дорога, к началу войны не оконченная, не могли быть
+
+    использованы для воинских перевозок по моб. расп. № 19.'
+  claim: Арзамас—Шихраны и Казанбургская дорога не могли использоваться для перевозок по № 19.
+  values:
+  - name: available_for_plan19
+    value: false
+    unit: логическое
+    applies_to: Арзамас—Шихраны; Казанбургская дорога
+  kind: fact
+  uncertainty: Невозможность использования по расписанию не доказывает полного отсутствия любого движения весь 1914
+    год.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-siberia-north
+  src: ushakov1928
+  file_page: 41
+  printed: '35'
+  quote: "Роль магистралей       Вологда\n                              — Вятка и Москва\n                     \
+    \                      — Вологда                     в вы-\nполнении воинских перевозок (частей ХХУ корпуса\
+    \ и сибирских\nэшелонов) была очевидна и учитывалась заранее."
+  claim: Вологда—Вятка и Москва—Вологда несут потоки XXV корпуса и сибирских эшелонов.
+  values:
+  - name: shared_flows
+    value:
+    - XXV корпус
+    - сибирские эшелоны
+    unit: поток
+    applies_to: Вологда—Вятка; Москва—Вологда
+  kind: plan
+  uncertainty: Нет индивидуального расписания сибирских корпусов.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-turkestan6
+  src: ushakov1928
+  file_page: 54
+  printed: '48'
+  quote: "Для достижения предельной.провозной способности\n ревозки войск.\n                Ср.-Азиатской и Ташкентской\
+    \ дорог требовалось\n                командирование подвижного состава, чего при войне\nна Западе выполнить\
+    \ было нельзя, почему для перевозки кор-\nпысов на западную границу уже после объявления мобилизации\nвуработано\
+    \ было Упвосо, подобно тому, как для сибирской ма-\nгистрали, особое задание, конечно, сильно пониженное против\n\
+    максимального, основанное на наличном парке подвижного состава\nэтих дорог. Поэтому на Ср.-Азиатской и Ташкентской\
+    \ ж. д. не\nбыл введен максимальный график, а все воинские перевозки были\nвыполнены по коммерческому графику,\
+    \ при задании в 6 пар\nвоинских поездов, для чего не потребовалось даже открытия\nразъездов."
+  claim: Туркестанские перевозки выполнялись по коммерческому графику с заданием шесть пар воинских поездов.
+  values:
+  - name: military_capacity
+    value: 6
+    unit: пар/сут
+    applies_to: Средне-Азиатская и Ташкентская дороги
+  - name: maximum_schedule_used
+    value: false
+    unit: логическое
+    applies_to: туркестанские перевозки
+  kind: fact
+  uncertainty: Особое задание выработали после объявления мобилизации; шесть пар — не вся техническая емкость.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-siberia8
+  src: ushakov1928
+  file_page: 51
+  printed: '45'
+  quote: 'Вслед за объявлением войны Упвосо было спешно разработано
+
+    особое задание для перевозки на запад сибирских корпусов, в
+
+    зависимости от наличного на сибирской магистрали подвижного
+
+    состава. По этому заданию число воинских поездов равнялось восьми
+
+    (т. е. соответствовало фактическому наличию подвижного состава).'
+  claim: Для вывоза сибирских корпусов после объявления войны приняли особое задание восемь воинских поездов.
+  values:
+  - name: military_trains
+    value: 8
+    unit: поезд; контекст суточного графика
+    applies_to: сибирская магистраль
+  kind: fact
+  uncertainty: В этом абзаце «восьми» без «пар», предыдущий даёт 8 пар; не подменять позднейшими 13–16 у Айрапетова.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-siberia-oneway
+  src: ushakov1928
+  file_page: 51
+  printed: '45'
+  quote: 'на однопутных участках
+
+    Самаро-Златоустовской и Сызрано-Вяземской ж. д. установлено было на неделю
+
+    одностороннее движение эшелонов и т. д. (см. дело В. Архива № 356).'
+  claim: На неделю ввели одностороннее движение на однопутных участках Самаро-Златоустовской и Сызрано-Вяземской
+    дорог.
+  values:
+  - name: one_way_days
+    value: 7
+    unit: сут
+    applies_to: однопутные участки Самаро-Златоустовской и Сызрано-Вяземской
+  kind: fact
+  secondary: см. дело В. Архива № 356
+  uncertainty: Сноска о мерах ускорения IV Сибирского корпуса, без календарных дат недели.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-siberia-fast
+  src: airapetov2014
+  file_page: 113
+  printed: '112'
+  quote: "но в период сосредоточения\n    по требованию Ставки и штабов фронтов в связи с начавшимся наступлени-\n\
+    \    ем противника перевозки других были ускорены, что для сибирских войск\n    достигало трех-четырех суток."
+  claim: По цитируемому Головину перевозки сибирских войск ускорялись на три-четыре дня.
+  values:
+  - name: transport_acceleration
+    value:
+    - 3
+    - 4
+    unit: сут
+    applies_to: сибирские войска
+  kind: fact
+  uncertainty: Цитата Головина у Айрапетова; конкретные корпуса и даты не названы.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-siberia13-16
+  src: airapetov2014
+  file_page: 113
+  printed: '112'
+  quote: "Некоторые трудности наблюдались только на Сибирской железной\n    дороге, где пришлось увеличить движение\
+    \ с запланированных восьми пар\n    воинских поездов до тринадцати. С этой задачей дорога справилась, более\n\
+    \    того, в сентябре там установилось регулярное движение в 16 пар поездов157."
+  claim: Сибирская дорога увеличила воинское движение с восьми до тринадцати пар; в сентябре — регулярное движение
+    шестнадцати пар.
+  values:
+  - name: planned_military_capacity
+    value: 8
+    unit: пар/сут
+    applies_to: Сибирская дорога
+  - name: military_capacity
+    value: 13
+    unit: пар/сут
+    applies_to: Сибирская дорога
+  - name: regular_capacity
+    value: 16
+    unit: пар/сут
+    applies_to: Сибирская дорога
+    date: 1914-09
+  kind: fact
+  uncertainty: Для сентябрьских 16 пар не уточнено, все ли воинские. Различать начальное задание и последующее усиление.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xx-transfer
+  src: airapetov2014
+  file_page: 191
+  printed: '190'
+  quote: "Перед началом военных действий из 4-й армии был изъят 20-й армей-\n    ский корпус и отправлен в состав\
+    \ 1-й армии генерала П. К. Ренненкампфа,\n    чтобы компенсировать отнятые у него корпуса для формирования Особой\n\
+    \    армии, собиравшейся под Варшавой для вторжения в Германию."
+  claim: XX корпус изъят из 4-й в 1-ю армию для компенсации корпусов, отданных Особой армии под Варшавой.
+  values:
+  - name: army_from
+    value: 4
+    unit: номер армии
+    applies_to: XX корпус
+  - name: army_to
+    value: 1
+    unit: номер армии
+    applies_to: XX корпус
+  - name: special_army_area
+    value: Варшава
+    unit: район
+    applies_to: Особая армия
+  kind: fact
+  uncertainty: В core об этом лишь оговорка uncertainty; здесь отдельное утверждение о механизме перераспределения.
+    Дата не дана.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-actual5
+  src: gerasimov2014v1
+  file_page: 444
+  printed: '443'
+  quote: '5-я армия
+
+    (командующий генерал от кавалерии П. А. Плеве, начальник штаба генерал-
+
+    лейтенант Е. К. Миллер) имела четыре армейских корпуса (XXV, XIX, V и
+
+    XVII – восемь пехотных дивизий) и три кавалерийские дивизии.'
+  claim: 5-я армия при начальном развертывании имела V, XVII, XIX и XXV корпуса.
+  values:
+  - name: corps
+    value:
+    - XXV
+    - XIX
+    - V
+    - XVII
+    unit: корпус
+    applies_to: 5-я армия
+  - name: infantry_divisions
+    value: 8
+    unit: дивизия
+    applies_to: 5-я армия
+  kind: fact
+  uncertainty: Сводное состояние, не даты завершения выгрузки.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-actual3
+  src: gerasimov2014v1
+  file_page: 444
+  printed: '443'
+  quote: '3-я армия (командующий генерал от инфантерии Н. В. Рузский, начальник
+
+    штаба генерал-лейтенант В. М. Драгомиров) имела в своем составе четыре
+
+    корпуса (XXI, XI, IX и X – 12 пехотных дивизий) и три кавалерийских диви-
+
+    зии.'
+  claim: 'Начальный состав 3-й армии у Герасимова: XXI, XI, IX и X корпуса.'
+  values:
+  - name: corps
+    value:
+    - XXI
+    - XI
+    - IX
+    - X
+    unit: корпус
+    applies_to: 3-я армия
+  kind: fact
+  uncertainty: Рядом даны 12 пд при четырёх обычных двухдивизионных корпусах — число не принято в values. Дат прибытия
+    нет.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-actual8
+  src: gerasimov2014v1
+  file_page: 445
+  printed: '444'
+  quote: 'ник штаба генерал-майор П. Н. Ломновский) состояла из трех корпусов (VII,
+
+    VIII и XII – восемь пехотных дивизий) и трех кавалерийских дивизий.'
+  claim: 'Начальный состав 8-й армии: VII, VIII и XII корпуса.'
+  values:
+  - name: corps
+    value:
+    - VII
+    - VIII
+    - XII
+    unit: корпус
+    applies_to: 8-я армия
+  kind: fact
+  uncertainty: Название 8-й армии на предыдущей странице. Восемь пд при трёх корпусах требуют уточнения; отсутствие
+    XXIV не устанавливает дату его прибытия.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-caucasus-discrepancy
+  src: gerasimov2014v1
+  file_page: 444
+  printed: '443'
+  quote: 'Кроме того,
+
+    в ее состав во второй период сосредоточения прибыл III Кавказский корпус.'
+  claim: Герасимов относит прибытие III Кавказского корпуса во второй период сосредоточения к 5-й армии.
+  values:
+  - name: arrival_army
+    value: 5
+    unit: номер армии
+    applies_to: III Кавказский корпус
+  - name: concentration_period
+    value: 2
+    unit: период
+    applies_to: III Кавказский корпус
+  kind: fact
+  uncertainty: 'Разночтение: план назначает корпус в 3-ю, Айрапетов — для замены потерь 4-й, далее Герасимов относит
+    к 4-й. Не исправлять без проверки.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-caucasus-army4
+  src: gerasimov2014v1
+  file_page: 490
+  printed: '489'
+  quote: '21 августа (3 сентября)
+
+    Н. И. Иванов отдал директиву о переходе в общее наступление с целью от-
+
+    бросить противника к Висле и Сану. На правом фланге фронта была образо-
+
+    вана 9-я армия под командованием генерала от инфантерии П. А. Лечицкого
+
+    в составе XVIII и XIV корпусов. XVI Гренадерский, Гвардейский и III Кав-
+
+    казский корпуса оставались в 4-й армии.'
+  claim: К контрнаступлению конца августа III Кавказский корпус числится в 4-й армии вместе с XVI, Гренадерским
+    и Гвардейским.
+  values:
+  - name: corps
+    value:
+    - XVI
+    - Гренадерский
+    - Гвардейский
+    - III Кавказский
+    unit: корпус
+    applies_to: 4-я армия
+    date: '1914-09-03'
+  kind: fact
+  uncertainty: Дата по контексту директивы 21 августа (3 сентября); не точная дата прибытия. После XVI в OCR пропущена
+    запятая.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-secondary-arriving
+  src: gerasimov2014v1
+  file_page: 445
+  printed: '444'
+  quote: 'Но были разверну-
+
+    ты не все части. Некоторые второочередные дивизии продолжали прибывать
+
+    к своим армиям уже в ходе первых операций. Общее количество сил Юго-
+
+    Западного фронта составляло не более 75 % от предусмотренных планом430.'
+  claim: Второочередные дивизии продолжали прибывать во время первых операций; наличность ЮЗФ не превышала 75% плана.
+  values:
+  - name: strength_fraction_max
+    value: 0.75
+    unit: доля плановой численности
+    applies_to: Юго-Западный фронт
+  kind: fact
+  secondary: История армии и флота России. От армии Империи к Красной Армии Республики. М., 2008. С. 203.
+  uncertainty: Сводная оценка без перечня дивизий, календарных дат и эшелонов.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-golovin-end
+  src: golovin1939v1
+  file_page: 179
+  printed: '181'
+  quote: "Въ виду того, что сосредоточеніе силъ, предназна- \nченныхъ въ «Дѣпствующую Армію», закончилось лишь черезъ\
+    \ 2г/2 \nмѣсяца, установить численность войскъ и учрежденій, бывшихъ на \nтеатрѣ военныхъ дѣйствій ранѣе 1/14\
+    \ октября, не представляется  \nвозможными"
+  claim: Головин относит завершение сосредоточения всей Действующей армии примерно к двум с половиной месяцам.
+  values:
+  - name: concentration_duration
+    value: 2.5
+    unit: месяц
+    applies_to: вся Действующая армия
+  kind: fact
+  uncertainty: OCR «2г/2» прочитан как 2½. Масштаб включает учреждения всей армии; не сопоставим напрямую с готовностью
+    отдельных корпусов и плановыми 40 днями.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xxiv-present-0828
+  src: gerasimov2014v1
+  file_page: 488
+  printed: '487'
+  quote: 'С рассветом 15 (28) августа А. А. Брусилов оставил XXIV корпус за-
+
+    слоном у Галича, а остальные три корпуса направил к Львову.'
+  claim: XXIV корпус к 15 (28) августа уже действовал в 8-й армии как заслон у Галича.
+  values:
+  - name: observed_present
+    value: true
+    unit: логическое
+    applies_to: XXIV корпус; Галич, 8-я армия
+    date: '1914-08-28'
+  kind: fact
+  uncertainty: Это предельная дата появления боевых частей на театре, не завершение выгрузки корпуса, парков или
+    тылов.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-xxiv-halych-0904
+  src: gerasimov2014v1
+  file_page: 489
+  printed: '488'
+  quote: 22 августа (4 сентября) части XXIV корпуса 8-й армии заняли Галич.
+  claim: Части XXIV корпуса 8-й армии заняли Галич 22 августа (4 сентября).
+  values:
+  - name: observed_present
+    value: true
+    unit: логическое
+    applies_to: части XXIV корпуса; Галич
+    date: '1914-09-04'
+  kind: fact
+  uncertainty: Боевой эпизод и подчинение; дата прибытия эшелонов не дана.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-caucasus-present-0830
+  src: airapetov2014
+  file_page: 213
+  printed: '212'
+  quote: "К 30 августа 3-й Кавказский корпус остановил наступление В. Данкля на\n    правом фланге 4-й армии."
+  claim: К 30 августа III Кавказский корпус уже остановил наступление Данкля на правом фланге 4-й армии.
+  values:
+  - name: observed_present
+    value: true
+    unit: логическое
+    applies_to: III Кавказский корпус; 4-я армия
+    date: '1914-08-30'
+  kind: fact
+  uncertainty: Одиночная дата по контексту дана новым стилем; точный день прибытия и наличие парков/тылов не установлены.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-guards-diversion
+  src: airapetov2014
+  file_page: 213
+  printed: '212'
+  quote: "Уже 29 августа в Люблин из-под Варшавы была отправлена 1-я гвардейская\n    пехотная дивизия515. Направляясь\
+    \ на вокзал, пехота прошла через город.\n    Ее провожали бурными приветствиями. «Толпы народа останавливались\n\
+    \    на улице, — вспоминал преображенец, — а женщины бросали в ряды полка\n    цветы»516. 30 августа Гвардейский\
+    \ корпус выдвинулся к Ивангороду, а 31 ав-\n    густа он был срочно направлен к Люблину, так как противник находился\n\
+    \    всего в одном переходе от города517."
+  claim: Гвардейские части перенаправлялись с Варшавского направления к Люблину 29–31 августа.
+  values:
+  - name: departure_date
+    value: '1914-08-29'
+    unit: дата нового стиля
+    applies_to: 1 гв. пд; Варшава→Люблин
+  - name: diversion_date
+    value: '1914-08-31'
+    unit: дата нового стиля
+    applies_to: Гвардейский корпус; к Люблину
+  kind: fact
+  uncertainty: Даты без парного старого стиля; новый стиль по контексту. Это отправление и перенаправление, не конец
+    сосредоточения.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-supply240
+  src: ushakov1928
+  file_page: 103
+  printed: '97'
+  quote: 'По расчетам Упвосо, вошедшим в планы перевозок по распи-
+
+    санию 1910 г., потребность в одних только продовольственных
+
+    поездах, в период перевозок по сосредоточению, выражалась
+
+    общей цифрой 192 поезда, уменьшавшей настолько же число
+
+    поездов по сосредоточению.                 Учитывая потребность 7-й и 8-й армий,
+
+    а также потребность всех армий в прочих грузах снабжения,
+
+    надо принять общую цифру поездов под грузы снабжения рав-
+
+    ной примерно 240.'
+  claim: Снабжение при сосредоточении занимало около 240 поездов, включая 192 продовольственных по расчёту 1910
+    года.
+  values:
+  - name: food_trains
+    value: 192
+    unit: поезд
+    applies_to: планы перевозок 1910
+  - name: supply_trains_approx
+    value: 240
+    unit: поезд
+    applies_to: включая 7-ю и 8-ю армии и прочие грузы
+  kind: plan
+  plan_version: моб. расписание 1910 года
+  uncertainty: 240 — приблизительная авторская оценка за период; не суточный поток.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-capacity-poles28
+  src: ushakov1928
+  file_page: 103
+  printed: '97'
+  quote: на Полесских также 4 корпуса, при задании 28 пар поездов
+  claim: На Полесских дорогах перевозки четырёх корпусов рассчитывались при задании 28 пар поездов.
+  values:
+  - name: corps_count
+    value: 4
+    unit: корпус
+    applies_to: Полесские дороги
+  - name: military_capacity
+    value: 28
+    unit: пар/сут
+    applies_to: Полесские дороги
+  kind: plan
+  plan_version: расписание 1910 года
+  uncertainty: Не заменяет 16 пар Брянск—Брест из другого расчёта на с.112, уже внесённого в core; различаются охват
+    и задания.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-military-mk
+  src: zaionchkovsky1926
+  file_page: 132
+  printed: '136'
+  quote: 'Московско-Казанская . . :                        9—40                1—6        4-8 (4-й день).'
+  claim: Число пар для воинских перевозок на Московско-Казанская дороге по данным 1913 года.
+  values:
+  - name: military_pairs_day2
+    value:
+    - 1
+    - 6
+    unit: пар/сут
+    applies_to: Московско-Казанская
+  - name: military_pairs_full
+    value:
+    - 4
+    - 8
+    unit: пар/сут
+    applies_to: Московско-Казанская
+  kind: plan
+  plan_version: задания железным дорогам по данным 1913 года
+  uncertainty: Воинская доля, не общая техническая емкость. Разброс по участкам дороги; 5–16–20 сохранено списком
+    без догадки о распределении по участкам.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-military-sv
+  src: zaionchkovsky1926
+  file_page: 132
+  printed: '136'
+  quote: 'Сызрано-Вяземская . . .                          14-22                  4           10
+
+    '
+  claim: Число пар для воинских перевозок на Сызрано-Вяземская дороге по данным 1913 года.
+  values:
+  - name: military_pairs_day2
+    value:
+    - 4
+    - 4
+    unit: пар/сут
+    applies_to: Сызрано-Вяземская
+  - name: military_pairs_full
+    value:
+    - 10
+    - 10
+    unit: пар/сут
+    applies_to: Сызрано-Вяземская
+  kind: plan
+  plan_version: задания железным дорогам по данным 1913 года
+  uncertainty: Воинская доля, не общая техническая емкость. Разброс по участкам дороги; 5–16–20 сохранено списком
+    без догадки о распределении по участкам.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-military-sz
+  src: zaionchkovsky1926
+  file_page: 132
+  printed: '136'
+  quote: Самаро-Златоуст ...                              12—40                4 —6       8-18
+  claim: Число пар для воинских перевозок на Самаро-Златоустовская дороге по данным 1913 года.
+  values:
+  - name: military_pairs_day2
+    value:
+    - 4
+    - 6
+    unit: пар/сут
+    applies_to: Самаро-Златоустовская
+  - name: military_pairs_full
+    value:
+    - 8
+    - 18
+    unit: пар/сут
+    applies_to: Самаро-Златоустовская
+  kind: plan
+  plan_version: задания железным дорогам по данным 1913 года
+  uncertainty: Воинская доля, не общая техническая емкость. Разброс по участкам дороги; 5–16–20 сохранено списком
+    без догадки о распределении по участкам.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-military-ru
+  src: zaionchkovsky1926
+  file_page: 132
+  printed: '136'
+  quote: Рязано-Уральск.             ....                  6—25                2-6        5-16—20
+  claim: Число пар для воинских перевозок на Рязано-Уральская дороге по данным 1913 года.
+  values:
+  - name: military_pairs_day2
+    value:
+    - 2
+    - 6
+    unit: пар/сут
+    applies_to: Рязано-Уральская
+  - name: military_pairs_full
+    value:
+    - 5
+    - 16
+    - 20
+    unit: пар/сут
+    applies_to: Рязано-Уральская
+  kind: plan
+  plan_version: задания железным дорогам по данным 1913 года
+  uncertainty: Воинская доля, не общая техническая емкость. Разброс по участкам дороги; 5–16–20 сохранено списком
+    без догадки о распределении по участкам.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-don4
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 4 Донск. каз. див. Холм 23 27 дни
+  claim: '4-я Донская казачья дивизия: пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 23
+    - 27
+    unit: день мобилизации
+    applies_to: 4-я Донская казачья дивизия
+  - name: destination
+    value: Холм
+    unit: пункт
+    applies_to: 4-я Донская казачья дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Плановые сроки; скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-don5
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: '5 Донск. каз. Холм
+
+    28-30 дни'
+  claim: '5-я Донская казачья дивизия: пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 28
+    - 30
+    unit: день мобилизации
+    applies_to: 5-я Донская казачья дивизия
+  - name: destination
+    value: Холм
+    unit: пункт
+    applies_to: 5-я Донская казачья дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Плановые сроки; скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cavbrig2
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: 2 отд. кав. бриг. Холм 7—8 дни
+  claim: '2-я отдельная кавалерийская бригада: пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 7
+    - 8
+    unit: день мобилизации
+    applies_to: 2-я отдельная кавалерийская бригада
+  - name: destination
+    value: Холм
+    unit: пункт
+    applies_to: 2-я отдельная кавалерийская бригада
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Плановые сроки; скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cavbrig3
+  src: zaionchkovsky1926
+  file_page: 256
+  printed: '260'
+  quote: "3 отд. кав. бриг. Ковель\n 8—9 дни."
+  claim: '3-я отдельная кавалерийская бригада: пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 8
+    - 9
+    unit: день мобилизации
+    applies_to: 3-я отдельная кавалерийская бригада
+  - name: destination
+    value: Ковель
+    unit: пункт
+    applies_to: 3-я отдельная кавалерийская бригада
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Плановые сроки; скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-kuban1
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: '1 Куб. каз. дивизия Деражня.
+
+    19—22 дни'
+  claim: '1-я Кубанская казачья дивизия: пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 19
+    - 22
+    unit: день мобилизации
+    applies_to: 1-я Кубанская казачья дивизия
+  - name: destination
+    value: Деражня
+    unit: пункт
+    applies_to: 1-я Кубанская казачья дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Плановые сроки; скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-terek
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 'Терская каз,
+
+    див. Проскуров, 25—29 дни.'
+  claim: 'Терская казачья дивизия: пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 25
+    - 29
+    unit: день мобилизации
+    applies_to: Терская казачья дивизия
+  - name: destination
+    value: Проскуров
+    unit: пункт
+    applies_to: Терская казачья дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: Плановые сроки; скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-cauc-cossacks
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 1 Кавказ, каз. див. Дубно, Кривин 13—19 дни
+  claim: 'Кавказская казачья дивизия: пункт и сроки сосредоточения.'
+  values:
+  - name: arrival_window
+    value:
+    - 13
+    - 19
+    unit: день мобилизации
+    applies_to: Кавказская казачья дивизия
+  - name: destination
+    value: Дубно—Кривин
+    unit: пункт
+    applies_to: Кавказская казачья дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: В составе на с.260 названа 3-я Кавказская казачья, в расписании на с.261 OCR «1 Кавказ»; номер в
+    values не фиксирован. Скан не проверен.
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-kuban2
+  src: zaionchkovsky1926
+  file_page: 257
+  printed: '261'
+  quote: 2 Куб. как. див. Проскуров, 20—23—27 дни
+  claim: 2-я Кубанская казачья дивизия назначена в Проскуров со сложной записью сроков 20–23–27.
+  values:
+  - name: arrival_days_raw
+    value:
+    - 20
+    - 23
+    - 27
+    unit: день мобилизации
+    applies_to: 2-я Кубанская казачья дивизия
+  - name: destination
+    value: Проскуров
+    unit: пункт
+    applies_to: 2-я Кубанская казачья дивизия
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, указания 1 мая 1912 года
+  uncertainty: 'Три числа не сведены к диапазону: распределение по частям и этапам не установлено; OCR «как.» сохранён.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex
+- id: cm-plan40
+  src: zaionchkovsky1926
+  file_page: 262
+  printed: '266'
+  quote: "Полное сосредоточение всех армий, за исключе­\n  нием 14 сотен, достигается к 40 дню мобилизации;\n  эта\
+    \ же цифра одинаково относится и к обоим фронтам."
+  claim: По сводке варианта А полное сосредоточение всех армий, кроме 14 сотен, достигается к 40-му дню.
+  values:
+  - name: full_concentration_day
+    value: 40
+    unit: день мобилизации
+    applies_to: все армии и оба фронта
+  - name: excluded_cossack_squadrons
+    value: 14
+    unit: сотня
+    applies_to: исключение из полного сосредоточения
+  kind: plan
+  plan_version: моб. расп. № 19, вариант А, сводка главы 14
+  uncertainty: 'Внутреннее расхождение со строкой XXIV корпуса: парки на 49-й день. Возможно различие охвата боевых
+    частей и парков; источник не объясняет.'
+  checks:
+    scan: false
+    historian: false
+    independent: []
+  added_by: codex

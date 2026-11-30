@@ -1,0 +1,232 @@
+# Каталог источников. Ручной файл — правится людьми; всё остальное в sources/ генерирует tools/build_index.py.
+# Поле verify: что не удалось подтвердить по титулу/выходным данным в самом файле — сверить с библиотечной записью.
+# text: pdf_text | djvu_text | ocr (tesseract rus, data/ocr/<id>) | doc | none
+# orthography: modern | prereform (ѣ, і, ъ — для поиска нормализуется, цитировать дословно)
+
+- id: ushakov1928
+  type: monograph
+  authors: [{family: Ушаков, given: К.}]
+  title: Подготовка военных сообщений России к мировой войне
+  place: М.; Л.
+  year: 1928
+  file: historic_sources/Ушаков. Подготовка военных сообщений к мировой войне.pdf
+  sha256_16: 88f4f007ec2823c9
+  text: pdf_text
+  orthography: modern
+  provenance: Internet Archive (OCR)
+  relevance: ["ж/д пропускная способность", "моб. расписание № 19", "воинские перевозки", "тыловые магистрали"]
+  notes: Ключевой источник для модели. Ссылки на «В. И. Арх., д. №…» — цитировать как «цит. по».
+  verify: ["издательство (Госиздат, отдел военной лит.?)"]
+- id: zaionchkovsky1926
+  type: monograph
+  authors: [{family: Зайончковский, given: А. М.}]
+  title: "Подготовка России к империалистической войне: очерки военной подготовки и первоначальных планов: по архивным документам"
+  place: М.
+  publisher: Государственное военное издательство
+  year: 1926
+  file: historic_sources/Зайончковский. Подготовка России к мировой войне.pdf
+  sha256_16: 1b8fc1e5ef26df9f
+  text: pdf_text
+  orthography: modern
+  relevance: ["моб. расписания 1910/№ 19", "готовность эшелонов", "сроки сосредоточения", "пропускная способность по дорогам"]
+  notes: Имя файла не совпадает с заглавием книги. Приложение с пунктами посадки/высадки — ранняя редакция плана.
+  verify: ["год на титуле распознан как «1 9 6»"]
+- id: airapetov2014
+  type: monograph
+  authors: [{family: Айрапетов, given: О. Р.}]
+  title: "Участие Российской империи в Первой мировой войне (1914–1917): 1914. Начало"
+  place: М.
+  publisher: Кучково поле
+  year: 2014
+  pages: 640
+  isbn: 978-5-9950-0402-8
+  file: historic_sources/Айрапетов. Т. 1.pdf
+  sha256_16: a32457a3de8ccc50
+  text: pdf_text
+  orthography: modern
+  relevance: ["фактический ход операций 1914", "4-я армия", "прибытие эшелонов"]
+- id: gerasimov2014v1
+  type: collective_monograph
+  editors: [{family: Герасимов, given: В. В.}]
+  title: Вооружённые силы России в Первой мировой войне (1914–1917)
+  volume: 1
+  place: М.
+  year: 2014
+  file: historic_sources/Вооруженные силы России в ПМВ. 2 тома/gerasimov_vv_vooruzhennye_sily_rossii_v_pervoi_mirovoi_voine.pdf
+  sha256_16: 8a3616b1574d82ce
+  text: pdf_text
+  orthography: modern
+  relevance: ["планы развертывания", "изменения 1912", "оперативные перевозки", "боевой путь корпусов"]
+  notes: Коллективный труд — при цитировании указывать автора главы, если указан.
+  verify: ["издательство (Кучково поле?)"]
+- id: gerasimov2014v2
+  type: collective_monograph
+  editors: [{family: Герасимов, given: В. В.}]
+  title: Вооружённые силы России в Первой мировой войне (1914–1917)
+  volume: 2
+  place: М.
+  year: 2014
+  file: historic_sources/Вооруженные силы России в ПМВ. 2 тома/gerasimov_vv_red_vooruzhennye_sily_rossii_v_pervoi_mirovoi_v.pdf
+  sha256_16: f7edabbfba9b6125
+  text: pdf_text
+  orthography: modern
+  relevance: ["демобилизация 1917–1918", "увольнение старших возрастов"]
+  verify: ["издательство"]
+- id: kazakov2007
+  type: article
+  authors: [{family: Казаков, given: А. Е.}]
+  title: "Организация и проведение военной мобилизации в Российской империи в 1914 году (на примере Казанского военного округа)"
+  container: Вестник Самарского государственного университета
+  year: 2007
+  issue: "5/3 (55)"
+  page_range: 187–193
+  file: historic_sources/Казаков. Мобилизация 1914 в Казанском ВО.pdf
+  sha256_16: f6954899d03cc251
+  text: pdf_text
+  orthography: modern
+  relevance: ["призыв запасных КВО 1914", "новобранцы по губерниям", "архивные шифры РГВИА/НАРТ/ГАРФ"]
+  notes: Таблица новобранцев в текстовом слое разваливается — цифры брать со скана. Первая страница статьи — с. 187 (выводится по колонтитулам).
+
+- id: zhdt1913
+  type: statistical
+  editors: [{family: Рачинский, given: В. В.}, {family: Соколов, given: В. Н.}, {family: Спенглер, given: Е. Н.}]
+  title: "Железнодорожный транспорт в 1913 г.: (статистические материалы)"
+  place: М.
+  publisher: Транспечать (Издание Бюро правлений ж. д.)
+  year: 1925
+  file: historic_sources/Железнодорожный транспорт 1913.pdf
+  sha256_16: a6113ed0f2053645
+  text: pdf_text
+  orthography: modern
+  relevance: ["длина и профиль линий", "подвижной состав", "грузооборот по дорогам 1913"]
+  notes: Таблицы в текстовом слое — мусор; значения вводить со скана, указывая таблицу/графу/строку.
+
+- id: russia1913
+  type: reference
+  editors: [{family: Анфимов, given: А. М.}, {family: Корелин, given: А. П.}]
+  title: "Россия 1913 год: статистико-документальный справочник"
+  place: СПб.
+  publisher: БЛИЦ
+  year: 1995
+  file: historic_sources/Россия в 1913 г. Справочник.pdf
+  sha256_16: 128768b047ad3826
+  text: pdf_text
+  orthography: modern
+  relevance: ["население", "сельское хозяйство", "промышленность", "транспорт 1913"]
+- id: sobolev1916
+  type: textbook
+  authors: [{family: Соболев, given: М. Н.}]
+  title: "Коммерческая география России: очерк хозяйственной статистики и географии России сравнительно с иностранными государствами"
+  edition: 8-е изд., испр. и доп.
+  place: Пг.
+  year: 1916
+  file: historic_sources/Коммерческая география России 1916.pdf
+  sha256_16: a3516a4b82ea4dfc
+  text: pdf_text
+  orthography: prereform
+  relevance: ["хозяйственная география губерний", "грузопотоки"]
+  verify: ["место и год издания по титулу"]
+- id: dmitriev1918
+  type: textbook
+  authors: [{family: Дмитриев, given: С.}]
+  title: "Экономическая география России: с рисунками и статистическими таблицами (о транспорте, промышленности и торговле)"
+  edition: 4-е изд.
+  place: М.
+  publisher: Т-во И. Д. Сытина
+  year: 1918
+  file: historic_sources/Экономическая география России 1913 (1918).pdf
+  sha256_16: 051e0eb49564c3f9
+  text: pdf_text
+  orthography: prereform
+  relevance: ["транспорт", "промышленность и торговля по районам"]
+  verify: ["инициалы автора", "заглавие (титул распознан плохо)"]
+- id: polikarpov2015
+  type: monograph
+  authors: [{family: Поликарпов, given: В. В.}]
+  title: "Русская военно-промышленная политика. 1914–1917: государственные задачи и частные интересы"
+  place: М.
+  publisher: Центрполиграф
+  year: 2015
+  pages: 383
+  isbn: 978-5-227-06136-2
+  file: historic_sources/Поликарпов. Русская военпромышленность_1914_1917.pdf
+  sha256_16: 428a355e4b196c1a
+  text: pdf_text
+  orthography: modern
+  relevance: ["военная промышленность", "снабжение"]
+- id: opalev2014
+  type: article
+  authors: [{family: Опалев, given: М. Н.}]
+  title: "Сооружение и эксплуатация железнодорожных мостов и переправ в нижнем течении Волги (конец XIX – первая половина XX в.)"
+  container: "Вестник Волгоградского государственного университета. Серия 4: История. Регионоведение. Международные отношения"
+  year: 2014
+  issue: "2 (26)"
+  file: historic_sources/Опалев. Железнодорожные мосты и переправы.pdf
+  sha256_16: ccb0c00244fddebc
+  text: pdf_text
+  orthography: modern
+  relevance: ["волжские переправы", "паромы Саратов/Покровск", "мосты"]
+  verify: ["страницы статьи в журнале"]
+- id: golovin1939v1
+  type: monograph
+  authors: [{family: Головин, given: Н. Н.}]
+  title: Военные усилия России в мировой войне
+  volume: 1
+  place: Париж
+  publisher: Товарищество объединённых издателей
+  year: 1939
+  file: historic_sources/Головин. Военные усилия России в Мировой войне.djvu
+  sha256_16: 24a85120170ab3b3
+  text: djvu_text
+  orthography: prereform
+  relevance: ["людские ресурсы", "мобилизация", "снабжение армии"]
+- id: sidorov1973
+  type: monograph
+  authors: [{family: Сидоров, given: А. Л.}]
+  title: Экономическое положение России в годы Первой мировой войны
+  place: М.
+  publisher: Наука
+  year: 1973
+  file: historic_sources/Сидоров. Эконположение России.djvu
+  sha256_16: 7442f3e7fda916ae
+  text: ocr
+  orthography: modern
+  relevance: ["экономика военного времени", "транспортный кризис 1914–1917"]
+  notes: Издание посмертное. Выходные данные по OCR оборота титула («© Издательство «Наука», 1973»).
+  verify: ["место издания"]
+- id: istoria_zhdt_t1
+  type: collective_monograph
+  title: "История железнодорожного транспорта России. Т. 1: 1836–1917"
+  editors: [{family: Фадеев, given: Г. М.}]
+  place: СПб.; М.
+  year: 1994
+  file: historic_sources/История железнодорожного транспорта России. Том 1.djvu
+  sha256_16: 737ef2b4b96877f1
+  text: ocr
+  orthography: modern
+  relevance: ["история сети", "строительство линий", "военные перевозки"]
+  notes: Сканы-развороты (две страницы на изображении) — печатные страницы ≠ страницы djvu.
+  notes2: Редколлегия — Г. М. Фадеев (председатель) и др. (OCR, стр. файла 5).
+  verify: ["издательство"]
+- id: kazan_krai_ww1
+  type: unpublished_text
+  title: Казанский край в период I мировой войны
+  file: historic_sources/КАЗАНСКИЙ КРАЙ В ПЕРИОД I МИРОВОЙ ВОЙНЫ.doc
+  sha256_16: 895c4bc1d3bb7c63
+  text: doc
+  orthography: modern
+  relevance: ["тыл Казанской губернии", "раненые", "беженцы"]
+  notes: Автор и происхождение не указаны — использовать как ориентир, не как ссылочный источник.
+  verify: ["автор", "где опубликовано"]
+- id: steinberg2010
+  type: monograph
+  authors: [{family: Steinberg, given: John W.}]
+  title: "All the Tsar's Men: Russia's General Staff and the Fate of the Empire, 1898–1914"
+  place: Washington, D.C.; Baltimore
+  publisher: Woodrow Wilson Center Press; Johns Hopkins University Press
+  file: historic_sources/Steinberg. All the Tsar's Men.pdf
+  sha256_16: 6ecf1de81f169f4c
+  text: pdf_text
+  orthography: modern
+  notes: В файле только 2 страницы (титул и оглавление) — запросить полную книгу.
+  verify: ["год издания"]

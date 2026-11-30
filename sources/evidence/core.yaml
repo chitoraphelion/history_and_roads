@@ -1,0 +1,198 @@
+# Карточки свидетельств — ядро для модели мобилизации КВО 1914 (добавлены вручную, Claude).
+# Проверка: .venv/bin/python tools/check_evidence.py
+
+- id: ush-cap-syzran-vyazma
+  src: ushakov1928
+  file_page: 43
+  printed: 37
+  quote: "Пропускная способность Сызрано-Вяземской ж. д. к началу войны была следующей"
+  claim: "Пропускная способность Сызрано-Вяземской ж. д. по участкам к началу войны, пар поездов в сутки; слабейший участок — Вязьма—Калуга (15—12)."
+  values:
+    - {name: capacity, value: "15-12", unit: пар/сут, applies_to: Вязьма—Калуга—Протопопово (Тула)}
+    - {name: capacity, value: "20-19", unit: пар/сут, applies_to: Ряжск—Моршанск—Пачелма}
+    - {name: capacity, value: "21-20", unit: пар/сут, applies_to: Пенза—Кузнецк}
+    - {name: capacity, value: "22-21", unit: пар/сут, applies_to: Кузнецк—Сызрань—Батраки}
+  kind: fact
+  uncertainty: "Строки участков 2, 3 и 5 распознаны с мусором (Тула—Узловая, Узловая—Ряжск, Пачелма—Пенза) — сверить по скану. Смысл пары чисел через тире (направления? нечёт/чёт?) не установлен."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: ush-cap-mkzhd
+  src: ushakov1928
+  file_page: 45
+  printed: 39
+  quote: "Пропускная способность участков М.-Казанской ж. д. была следующая"
+  claim: "Пропускная способность участков Московско-Казанской ж. д., пар поездов в сутки."
+  values:
+    - {name: capacity, value: "40/39", unit: пар/сут, applies_to: Москва—Рязань}
+    - {name: capacity, value: 21, unit: пар/сут, applies_to: Рязань—Арапово}
+    - {name: capacity, value: "16/17", unit: пар/сут, applies_to: Рузаевка—Батраки}
+    - {name: capacity, value: 8, unit: пар/сут, applies_to: Люберцы—Арзамас}
+    - {name: capacity, value: "11/9", unit: пар/сут, applies_to: Рузаевка—Тимирязево}
+  kind: fact
+  uncertainty: "Смысл дробной записи (40/39) не пояснён."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: ush-upvoso-calc-plan19
+  src: ushakov1928
+  file_page: 118
+  printed: 112
+  quote: "Таким образом для отправки 1312 эшелонов второго периода в 4 дня требовалось поднять в сутки 328 эш., между тем как по плану № 19 пропускная способность равнялась всего 223 поездам."
+  claim: "Расчёт Упвосо по плану № 19 — потребность второго периода против пропускной способности западных магистралей; для 4-й и 5-й армий 548 эшелонов (137 в сутки при 4 днях) против 98 пар — недостаток 39 пар."
+  values:
+    - {name: echelons_total, value: 3012, unit: эшелонов, applies_to: "все перевозки по сосредоточению (I 166 + II 1832 + III 1014)"}
+    - {name: echelons_period2_armies45, value: 548, unit: эшелонов, applies_to: 4-я и 5-я армии}
+    - {name: capacity, value: 30, unit: пар/сут, applies_to: Двинск—Белосток}
+    - {name: capacity, value: 33, unit: пар/сут, applies_to: Полоцк—Волковыск}
+    - {name: capacity, value: 33, unit: пар/сут, applies_to: Смоленск—Брест}
+    - {name: capacity, value: 16, unit: пар/сут, applies_to: Брянск—Брест}
+    - {name: capacity, value: 16, unit: пар/сут, applies_to: Киев—Сарны}
+    - {name: capacity, value: 40, unit: пар/сут, applies_to: Киев—Казатин}
+    - {name: capacity, value: 40, unit: пар/сут, applies_to: Жмеринка—Волочиск}
+    - {name: capacity, value: 15, unit: пар/сут, applies_to: Раздельная—Бендеры}
+    - {name: echelons, value: 300, unit: эшелонов, applies_to: "XVI, XXIV и 3-й Кавказский арм. корпуса"}
+  kind: plan
+  plan_version: "моб. расп. № 19 (расчёт Упвосо)"
+  secondary: "Доклад. записка ОВС. № 2753, д. упр. ген.-кварт. ГУГШ № 420."
+  uncertainty: "В тексте Брянск—Брест 16 и Киев—Сарны 18 в основном тексте при 16 в сноске; 33+26=59 для Александровской и Полесских — второе число 26 расходится со сноской 16."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: ush-east-lift-days
+  src: ushakov1928
+  file_page: 119
+  printed: 113
+  quote: "Без этой перестройки указанные две линии поднимали части ХУ] и ХХГ/ корпусов едва в 8-9 суток."
+  claim: "Сызрано-Вяземская (Сызрань—Ряжск) и Рязано-Уральская (Раненбург—Смоленск) без второй колеи поднимали части XVI и XXIV корпусов за 8–9 суток; Московско-Казанская (более 40 эшелонов при 6 парах) — не ранее 7 суток."
+  values:
+    - {name: lift_days, value: "8-9", unit: сут, applies_to: "XVI и XXIV корпуса, Сызрано-Вяземская и Рязано-Уральская"}
+    - {name: echelons, value: ">40", unit: эшелонов, applies_to: войска на линии Казань—Рузаевка—Рязань}
+    - {name: capacity, value: 6, unit: пар/сут (воинских), applies_to: Казань—Рузаевка—Рязань}
+    - {name: lift_days, value: ">=7", unit: сут, applies_to: Московско-Казанская ж. д.}
+  kind: plan
+  uncertainty: "«ХУ] и ХХГ/» — OCR от «XVI и XXIV». Фраза про 7 суток продолжается на с. 114."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: ush-upvoso-new-line
+  src: ushakov1928
+  file_page: 119
+  printed: 113
+  quote: "Недостаток железнодорожных линий для подвоза 4-й и 5-й армий, по мнению Упвосо, мог быть устранен постройкой двухколейной линии Тула — Сухиничи — Барановичи, мощностью 45 пар, после чего армии обеспечивались с излишком в 19 пар."
+  claim: "Историческое предложение «одной новой линии» — двухколейная Тула—Сухиничи—Барановичи (45 пар)."
+  values:
+    - {name: capacity, value: 45, unit: пар/сут, applies_to: Тула—Сухиничи—Барановичи (проект)}
+  kind: counterfactual
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: zai-readiness-kazan
+  src: zaionchkovsky1926
+  file_page: 114
+  printed: 118
+  quote: "Резервные округа — Казанский для Европейского фронта и Кавказа имел готовыми войска на 6—11 дни и парки—на 9—13 дни"
+  claim: "Мобилизационная готовность войск Казанского округа — первые/последние эшелоны войск с обозами на 6–11 дни, парков и хлебопекарен — на 9–13 дни (Московский: 5–7 / 8–10)."
+  values:
+    - {name: ready_window, value: "6-11", unit: день мобилизации, applies_to: КВО, войска с обозами}
+    - {name: ready_window, value: "9-13", unit: день мобилизации, applies_to: КВО, парки и хлебопекарни}
+    - {name: ready_window, value: "5-7", unit: день мобилизации, applies_to: МВО, войска с обозами}
+    - {name: ready_window, value: "8-10", unit: день мобилизации, applies_to: МВО, парки}
+  kind: plan
+  uncertainty: "Это плановые сроки готовности, не измеренные отправления 1914 г."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: zai-army4-plan19
+  src: zaionchkovsky1926
+  file_page: 255
+  printed: 259
+  quote: "Сосредоточение. Район Рейовиц, Люблина, Иван­города и Холма."
+  claim: "4-я армия (формируется Казанским округом) — сроки сосредоточения корпусов по плану."
+  values:
+    - {name: arrival_window, value: "11-17", unit: день мобилизации, applies_to: Гренадерский корпус → Холм}
+    - {name: arrival_window, value: "1-8", unit: день мобилизации, applies_to: "XIV корпус (18 пд) → Люблин; парки 9—10"}
+    - {name: arrival_window, value: "14-22", unit: день мобилизации, applies_to: "XVI корпус (41, 45, 47 пд) → Люблин, войска"}
+    - {name: arrival_window, value: "18-24", unit: день мобилизации, applies_to: XVI корпус, парки}
+    - {name: arrival_window, value: "19-25", unit: день мобилизации, applies_to: "XVI корпус, тыловые учреждения (OCR «19—2о»)"}
+    - {name: arrival_window, value: "22-29", unit: день мобилизации, applies_to: "XX корпус → Люблин"}
+    - {name: arrival_window, value: "28-34", unit: день мобилизации, applies_to: 80 пд → Луков}
+    - {name: arrival_window, value: "31-39", unit: день мобилизации, applies_to: 82 пд → Луков}
+    - {name: arrival_window, value: "29-33", unit: день мобилизации, applies_to: 83 пд → Ивангород}
+  kind: plan
+  plan_version: "план № 19, вариант А (изложение Зайончковского, гл. 14)"
+  secondary: "В.-Уч. Арх. д. № 169271."
+  uncertainty: "«19—2о» для тыловых учреждений — вероятно 19—25. Перед войной XX корпус изъят из 4-й армии (Айрапетов, с. 190)."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: air-army4-m24
+  src: airapetov2014
+  file_page: 191
+  printed: 190
+  quote: "На острие русской атаки находился ослабленный 14-й корпус, левее шла 45-я дивизия 16-го корпуса, эшелоны которого еще прибывали в Люблин из Казанского военного округа."
+  claim: "Факт 1914 — 4-я армия перешла в наступление 10 (23) августа (М24 при М1 = 18 июля ст. ст.) силой 6,5 пд и 2,5 кд; эшелоны XVI корпуса ещё прибывали; XX корпус изъят, 3-й Кавказский ещё не прибыл."
+  values:
+    - {name: offensive_day, value: 24, unit: день мобилизации, applies_to: 4-я армия, 10 (23) августа 1914}
+    - {name: divisions_present, value: 6.5, unit: пд, applies_to: 4-я армия к началу наступления}
+  kind: fact
+  uncertainty: "Перевод даты в день мобилизации — наш (М1 = 18.07 ст. ст.)."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: kaz-reservists-kvo
+  src: kazakov2007
+  file_page: 3
+  printed: 189
+  quote: "подлежало призыву: запасных 616250 человек, явилось на сборный пункт из их числа 585445; не состоявших на учете явилось 59039 человек; всего не явилось 30779"
+  claim: "Призыв запасных в КВО 1914 — явка ~95%; это люди, не эшелоны."
+  values:
+    - {name: reservists_called, value: 616250, unit: чел., applies_to: КВО 1914}
+    - {name: reservists_appeared, value: 585445, unit: чел., applies_to: КВО 1914}
+    - {name: unregistered_appeared, value: 59039, unit: чел., applies_to: КВО 1914}
+  kind: fact
+  secondary: "РГВИА. Ф. 1720. Оп. 3. Д. 233. Л. 253-256об."
+  uncertainty: "616250 − 585445 = 30805 ≠ 30779 (расхождение в самом источнике)."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: ush-sukhomlinov-62pct
+  src: ushakov1928
+  file_page: 61
+  printed: 55
+  quote: "62%/, эшело- нов частей войск, отмобилизованных и вполне готовых к пере- возке, приходится задерживать в пунктах их квартирования на несколько дней"
+  claim: "Письмо военного министра Сухомлинова министру финансов Коковцову (цит. по Ушакову): по плану перевозок 62% эшелонов, уже готовых к отправке, задерживаются на несколько дней, пока линии не освободятся; западные магистрали с конца 2-й недели не могут работать полным графиком, так как восточные и центральные дороги не подвозят эшелоны; 4000 эшелонов при 223 в сутки — к 26-му, фактически к 28-му дню."
+  values:
+    - {name: held_ready_echelons_share, value: 0.62, unit: доля, applies_to: эшелоны готовых частей по плану перевозок}
+    - {name: western_capacity, value: 223, unit: эшелонов/сут, applies_to: линии Двинск—Полоцк—Смоленск—Брянск—Киев—Жмеринка—Раздельная}
+    - {name: echelons_to_west, value: 4000, unit: эшелонов, applies_to: действующий мобилизационный план}
+  kind: plan
+  uncertainty: "Документ ведомства, просящего денег у Минфина, — возможна заинтересованность в преувеличении. Архивная ссылка Ушакова: письмо Сухомлинова Коковцову (В. И. Арх.); дата письма по OCR не читается — сверить со сканом."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: ush-dobryshin-plan-slack
+  src: ushakov1928
+  file_page: 117
+  printed: 111
+  quote: "многократная переработка части планов пере- возок по часто меняющимся заданиям генер.-квартирм. ГУГШ, ставившего при. этом условием не менять остальной части планов, что невыгодно отразилось на этих планах в смысле неполного использования пропускной способности"
+  claim: "Ген. Добрышин (докладная записка начальнику Генштаба 26.12.1913 № 2753, цит. по Ушакову, примечания), излагая позицию Упвосо, о погрешностях расчётов управления генерал-квартирмейстера ГУГШ: одинаковая готовность полевых и второочередных частей; не учтено расквартирование 3 корпусов и казачьей конницы в 4–5 днях пути восточнее московского меридиана; переделки планов по частым изменениям заданий ГУГШ без права менять остальное привели к неполному использованию пропускной способности некоторых дорог."
+  values: []
+  kind: plan
+  uncertainty: "Оценка участника межведомственного спора; в тексте — сноска к изложению программы Упвосо для расписания № 20."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude
+
+- id: ush-upvoso-4days-goal
+  src: ushakov1928
+  file_page: 117
+  printed: 111
+  quote: "могли быть закончены в определенный срок: после окончания мобилизации. Таким сроком Упвосо полагало установить 4 дня."
+  claim: "Цель Упвосо при подготовке расписания № 20: переустроить сеть так, чтобы перевозки по сосредоточению заканчивались через 4 дня после окончания мобилизации, независимо от сроков готовности; для № 20 рассчитывали привести корпуса в районы развёртывания в большинстве к 13–15-му дням."
+  values:
+    - {name: target_days_after_mobilization, value: 4, unit: сут, applies_to: перевозки по сосредоточению (цель Упвосо, расписание № 20)}
+    - {name: target_corps_arrival, value: [13, 15], unit: день мобилизации, applies_to: корпуса по расписанию № 20}
+  kind: plan
+  uncertainty: "Расписание № 20 намечалось к введению в ноябре 1914 г. и не действовало."
+  checks: {scan: false, historian: false, independent: []}
+  added_by: claude

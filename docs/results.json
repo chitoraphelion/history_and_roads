@@ -1,0 +1,1439 @@
+{
+ "1914": {
+  "metrics": {
+   "year": 1914,
+   "kappa": 1.0,
+   "cap_factor": 1.0,
+   "PoA": 1.0182822261246751,
+   "TC_UE": 80004.73592217261,
+   "TC_SO": 78568.33191192035,
+   "TC_LP_t0": 25305.337323945765,
+   "TC_LP_tau": 126632.91006485891,
+   "LP_unmet": 2113.2608701921918,
+   "UE_iters": 3000,
+   "SO_iters": 3000,
+   "UE_gap": 4.671696374586238e-05,
+   "SO_gap": 0.00019879866703975002,
+   "ue_max_vc": 2.8228389992089213,
+   "so_max_vc": 2.8190778483127303,
+   "km_open": 49170,
+   "km_closed": 0,
+   "commodities": {
+    "grain": {
+     "need": 3412.3788840628144,
+     "supply": 4119.821249582359,
+     "local": 106.70731707317076,
+     "short_product": 6.222853324423656,
+     "unsold": 713.6652188439683,
+     "global_short": 0.0,
+     "isolation": 6.222853324423656,
+     "assigned": 3406.156023296115,
+     "unmet_network": 653.4246311276845,
+     "delivered": 2752.731392168431,
+     "mean_km": 1249.9999999999998
+    },
+    "coal": {
+     "need": 3224.189776144337,
+     "supply": 3875.7099899766126,
+     "local": 952.2218509856333,
+     "short_product": 0.0,
+     "unsold": 651.5202138322758,
+     "global_short": 0.0,
+     "isolation": 0.0,
+     "assigned": 3224.189776144338,
+     "unmet_network": 1459.8362143831093,
+     "delivered": 1764.3535617612285,
+     "mean_km": 1000.0000000000003
+    },
+    "mil": {
+     "need": 0,
+     "assigned": 0,
+     "isolation": 0,
+     "unmet_network": 0,
+     "delivered": 0
+    }
+   },
+   "poa_sensitivity": [
+    {
+     "kappa_factor": 0.7,
+     "PoA": 1.0065650053322117,
+     "ue_max_vc": 4.027254069018186
+    },
+    {
+     "kappa_factor": 0.5,
+     "PoA": 1.0019136739446128,
+     "ue_max_vc": 5.638155696625461
+    }
+   ],
+   "capitals_grain": {
+    "need": 612.2619445372537,
+    "alloc": 612.2619445372537,
+    "delivered": 573.5465894333747
+   },
+   "groups": {
+    "grain": [
+     [
+      4022,
+      3406,
+      [
+       "KVZHD",
+       "RI"
+      ]
+     ],
+     [
+      98,
+      0,
+      [
+       "RI"
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       "RI"
+      ]
+     ],
+     [
+      0,
+      2,
+      [
+       "RI"
+      ]
+     ],
+     [
+      0,
+      1,
+      [
+       "RI"
+      ]
+     ],
+     [
+      0,
+      0,
+      [
+       "RI"
+      ]
+     ],
+     [
+      0,
+      0,
+      [
+       "RI"
+      ]
+     ],
+     [
+      0,
+      0,
+      [
+       "RI"
+      ]
+     ]
+    ],
+    "coal": [
+     [
+      3876,
+      3224,
+      [
+       "KVZHD",
+       "RI"
+      ]
+     ]
+    ]
+   }
+  },
+  "maxflow": [
+   {
+    "key": "grain_all",
+    "title": "Все зерновые районы года → Москва + Петроград",
+    "value": 2160.0,
+    "need": 612.3,
+    "cut": [
+     [
+      "shepetovka",
+      "rovno",
+      240.0
+     ],
+     [
+      "bakhmach",
+      "gomel",
+      120.0
+     ],
+     [
+      "bakhmach",
+      "bryansk",
+      240.0
+     ],
+     [
+      "tula",
+      "msk",
+      600.0
+     ],
+     [
+      "tula",
+      "kaluga",
+      120.0
+     ],
+     [
+      "orel",
+      "bryansk",
+      120.0
+     ],
+     [
+      "ryazan",
+      "msk",
+      600.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      120.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "south",
+    "title": "Юг: Новороссия, Левобережье, Дон, Кубань → Москва + Петроград",
+    "value": 1560.0,
+    "need": 612.3,
+    "cut": [
+     [
+      "shepetovka",
+      "rovno",
+      240.0
+     ],
+     [
+      "kiev",
+      "bakhmach",
+      240.0
+     ],
+     [
+      "kharkov",
+      "kursk",
+      600.0
+     ],
+     [
+      "kupyansk",
+      "valuyki",
+      120.0
+     ],
+     [
+      "millerovo",
+      "liski",
+      240.0
+     ],
+     [
+      "tsaritsyn",
+      "povorino",
+      120.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "blackearth",
+    "title": "Центральное Черноземье → Москва + Петроград",
+    "value": 2160.0,
+    "need": 612.3,
+    "cut": [
+     [
+      "shepetovka",
+      "rovno",
+      240.0
+     ],
+     [
+      "bakhmach",
+      "gomel",
+      120.0
+     ],
+     [
+      "bakhmach",
+      "bryansk",
+      240.0
+     ],
+     [
+      "tula",
+      "msk",
+      600.0
+     ],
+     [
+      "tula",
+      "kaluga",
+      120.0
+     ],
+     [
+      "orel",
+      "bryansk",
+      120.0
+     ],
+     [
+      "ryazan",
+      "msk",
+      600.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      120.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "volga",
+    "title": "Поволжье и Приуралье → Москва + Петроград",
+    "value": 1200.0,
+    "need": 612.3,
+    "cut": [
+     [
+      "tambov",
+      "kozlov",
+      240.0
+     ],
+     [
+      "povorino",
+      "gryazi",
+      120.0
+     ],
+     [
+      "povorino",
+      "liski",
+      120.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      120.0
+     ],
+     [
+      "ruzaevka",
+      "ryazan",
+      120.0
+     ],
+     [
+      "penza",
+      "ryazhsk",
+      240.0
+     ],
+     [
+      "tsaritsyn",
+      "likhaya",
+      120.0
+     ],
+     [
+      "tsaritsyn",
+      "tikhoretskaya",
+      120.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "siberia",
+    "title": "Западная Сибирь → Москва + Петроград",
+    "value": 360.0,
+    "need": 612.3,
+    "cut": [
+     [
+      "vyatka",
+      "bui",
+      120.0
+     ],
+     [
+      "syzran",
+      "penza",
+      240.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "donbass",
+    "title": "Донбасс → Москва + Петроград",
+    "value": 840.0,
+    "need": 584.7,
+    "cut": [
+     [
+      "dolinskaya",
+      "znamenka",
+      120.0
+     ],
+     [
+      "lozovaya",
+      "kharkov",
+      240.0
+     ],
+     [
+      "millerovo",
+      "liski",
+      240.0
+     ],
+     [
+      "popasnaya",
+      "kupyansk",
+      120.0
+     ],
+     [
+      "tsaritsyn",
+      "povorino",
+      120.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "grain_capped",
+    "title": "Все зерновые районы → столицы, с ограничением по излишкам (Q) и потребности (R)",
+    "value": 612.3,
+    "need": 612.3,
+    "cut": [],
+    "term": [
+     [
+      "сток",
+      "spb",
+      321.6
+     ],
+     [
+      "сток",
+      "msk",
+      290.7
+     ]
+    ]
+   }
+  ],
+  "delays": {},
+  "calib": {
+   "kappa": 1.0,
+   "gamma": {
+    "grain": 0.4734879294931802,
+    "coal": 0.25809568170311836
+   },
+   "target_km": {
+    "grain": 1250.0,
+    "coal": 1000.0
+   }
+  }
+ },
+ "1919": {
+  "metrics": {
+   "year": 1919,
+   "kappa": 1.0,
+   "cap_factor": 0.5,
+   "PoA": 1.0225919364435816,
+   "TC_UE": 34843.89767632993,
+   "TC_SO": 34074.097823919554,
+   "TC_LP_t0": 13128.41195692636,
+   "TC_LP_tau": 30755.06173005471,
+   "LP_unmet": 555.4694175954953,
+   "UE_iters": 3000,
+   "SO_iters": 3000,
+   "UE_gap": 5.3683835288815824e-05,
+   "SO_gap": 9.124726324629369e-05,
+   "ue_max_vc": 3.589166708138424,
+   "so_max_vc": 3.589166708138424,
+   "km_open": 46690,
+   "km_closed": 7095,
+   "commodities": {
+    "grain": {
+     "need": 1903.666889408622,
+     "supply": 2439.880554627465,
+     "local": 96.03658536585365,
+     "short_product": 903.1615436017378,
+     "unsold": 1439.3752088205815,
+     "global_short": 0.0,
+     "isolation": 903.1615436017378,
+     "assigned": 1000.5053458068832,
+     "unmet_network": 347.39108418901185,
+     "delivered": 653.1142616178713,
+     "mean_km": 1400.5286608200481
+    },
+    "coal": {
+     "need": 1623.7888406281327,
+     "supply": 1550.2839959906453,
+     "local": 46.77581022385567,
+     "short_product": 868.6936184430341,
+     "unsold": 795.1887738055465,
+     "global_short": 73.5048446374874,
+     "isolation": 795.1887738055467,
+     "assigned": 755.0952221850987,
+     "unmet_network": 4.261912967527907,
+     "delivered": 750.8333092175708,
+     "mean_km": 663.9512693407781
+    },
+    "mil": {
+     "need": 1039.9999999999998,
+     "assigned": 1021.9999999999998,
+     "isolation": 18.0,
+     "unmet_network": 203.81642043895562,
+     "delivered": 818.1835795610441
+    }
+   },
+   "poa_sensitivity": [
+    {
+     "kappa_factor": 0.7,
+     "PoA": 1.0045979319213563,
+     "ue_max_vc": 5.12738101162632
+    },
+    {
+     "kappa_factor": 0.5,
+     "PoA": 1.002381182195997,
+     "ue_max_vc": 7.178333416276848
+    }
+   ],
+   "capitals_grain": {
+    "need": 434.34680922151705,
+    "alloc": 312.1389819170798,
+    "delivered": 207.78905667756737
+   },
+   "groups": {
+    "grain": [
+     [
+      829,
+      1153,
+      [
+       "RED"
+      ]
+     ],
+     [
+      1185,
+      96,
+      [
+       "AFSR"
+      ]
+     ],
+     [
+      0,
+      301,
+      [
+       "POLAND"
+      ]
+     ],
+     [
+      179,
+      64,
+      [
+       "KOLCHAK",
+       "KVZHD"
+      ]
+     ],
+     [
+      139,
+      5,
+      [
+       "AFSR"
+      ]
+     ],
+     [
+      0,
+      112,
+      [
+       "AM",
+       "AZ",
+       "BATUM",
+       "GE"
+      ]
+     ],
+     [
+      0,
+      74,
+      [
+       "FINLAND"
+      ]
+     ],
+     [
+      60,
+      2,
+      [
+       "UNR"
+      ]
+     ],
+     [
+      49,
+      5,
+      [
+       "ROMANIA"
+      ]
+     ],
+     [
+      0,
+      37,
+      [
+       "LITHUANIA"
+      ]
+     ],
+     [
+      0,
+      20,
+      [
+       "LATVIA"
+      ]
+     ],
+     [
+      0,
+      19,
+      [
+       "NORTH"
+      ]
+     ],
+     [
+      0,
+      8,
+      [
+       "ESTONIA",
+       "NWA"
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       "LATVIA"
+      ]
+     ],
+     [
+      0,
+      2,
+      [
+       "MAKHNO"
+      ]
+     ],
+     [
+      0,
+      2,
+      [
+       "BERMONDT"
+      ]
+     ],
+     [
+      0,
+      0,
+      [
+       "TRANSCASP"
+      ]
+     ],
+     [
+      0,
+      0,
+      [
+       "NORTH"
+      ]
+     ]
+    ],
+    "coal": [
+     [
+      1002,
+      454,
+      [
+       "AFSR"
+      ]
+     ],
+     [
+      60,
+      849,
+      [
+       "RED"
+      ]
+     ],
+     [
+      401,
+      174,
+      [
+       "POLAND"
+      ]
+     ],
+     [
+      87,
+      67,
+      [
+       "KOLCHAK",
+       "KVZHD"
+      ]
+     ],
+     [
+      0,
+      40,
+      [
+       "LATVIA"
+      ]
+     ],
+     [
+      0,
+      27,
+      [
+       "AFSR"
+      ]
+     ],
+     [
+      0,
+      13,
+      [
+       "MAKHNO"
+      ]
+     ]
+    ]
+   },
+   "unified": {
+    "grain": {
+     "short_product": 0.0,
+     "unmet_network": 674.2029434520172,
+     "delivered": 1229.4639380984204
+    },
+    "coal": {
+     "short_product": 73.5048446374871,
+     "unmet_network": 692.2801094900187,
+     "delivered": 858.0038865006252
+    },
+    "capitals_grain_delivered": 315.51270757122904,
+    "max_util": 1.0000000000000004,
+    "mil_unmet_network": 214.54155160728587
+   }
+  },
+  "maxflow": [
+   {
+    "key": "grain_all",
+    "title": "Все зерновые районы года → Москва + Петроград",
+    "value": 480.0,
+    "need": 434.3,
+    "cut": [
+     [
+      "ryazan",
+      "msk",
+      300.0
+     ],
+     [
+      "ryazhsk",
+      "tula",
+      60.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      60.0
+     ],
+     [
+      "arzamas",
+      "msk",
+      60.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "south",
+    "title": "Юг: Новороссия, Левобережье, Дон, Кубань → Москва + Петроград",
+    "value": 0.0,
+    "need": 434.3,
+    "cut": [],
+    "term": []
+   },
+   {
+    "key": "blackearth",
+    "title": "Центральное Черноземье → Москва + Петроград",
+    "value": 480.0,
+    "need": 434.3,
+    "cut": [
+     [
+      "ryazan",
+      "msk",
+      300.0
+     ],
+     [
+      "ryazhsk",
+      "tula",
+      60.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      60.0
+     ],
+     [
+      "arzamas",
+      "msk",
+      60.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "volga",
+    "title": "Поволжье и Приуралье → Москва + Петроград",
+    "value": 420.0,
+    "need": 434.3,
+    "cut": [
+     [
+      "kozlov",
+      "ryazhsk",
+      120.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      60.0
+     ],
+     [
+      "ruzaevka",
+      "ryazan",
+      60.0
+     ],
+     [
+      "penza",
+      "ryazhsk",
+      120.0
+     ],
+     [
+      "arzamas",
+      "msk",
+      60.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "siberia",
+    "title": "Западная Сибирь → Москва + Петроград",
+    "value": 120.0,
+    "need": 434.3,
+    "cut": [
+     [
+      "kurgan",
+      "chelyabinsk",
+      120.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "donbass",
+    "title": "Донбасс → Москва + Петроград",
+    "value": 0.0,
+    "need": 534.6,
+    "cut": [],
+    "term": []
+   },
+   {
+    "key": "grain_capped",
+    "title": "Все зерновые районы → столицы, с ограничением по излишкам (Q) и потребности (R)",
+    "value": 434.3,
+    "need": 434.3,
+    "cut": [],
+    "term": [
+     [
+      "сток",
+      "spb",
+      171.2
+     ],
+     [
+      "сток",
+      "msk",
+      263.1
+     ]
+    ]
+   }
+  ],
+  "delays": {
+   "RED": {
+    "days_free": 5.77,
+    "km": 1025
+   },
+   "AFSR": {
+    "days_free": 6.52,
+    "km": 1082
+   },
+   "KOLCHAK": {
+    "days_free": 13.98,
+    "km": 2790
+   }
+  },
+  "calib": {
+   "kappa": 1.0,
+   "gamma": {
+    "grain": 0.4734879294931802,
+    "coal": 0.25809568170311836
+   },
+   "target_km": {
+    "grain": 1250.0,
+    "coal": 1000.0
+   }
+  }
+ },
+ "1921": {
+  "metrics": {
+   "year": 1921,
+   "kappa": 1.0,
+   "cap_factor": 0.35,
+   "PoA": 1.009963282779692,
+   "TC_UE": 59767.441774094405,
+   "TC_SO": 59177.83625717387,
+   "TC_LP_t0": 6517.215600455723,
+   "TC_LP_tau": 27965.297581360777,
+   "LP_unmet": 805.2618287463798,
+   "UE_iters": 3000,
+   "SO_iters": 3000,
+   "UE_gap": 0.00010834888391703558,
+   "SO_gap": 0.00029243032660253163,
+   "ue_max_vc": 3.0172557106091373,
+   "so_max_vc": 2.976780279362105,
+   "km_open": 49634,
+   "km_closed": 4151,
+   "commodities": {
+    "grain": {
+     "need": 2401.461744069495,
+     "supply": 1305.8803875709991,
+     "local": 70.66488473103908,
+     "short_product": 1131.8430504510527,
+     "unsold": 36.26169395255597,
+     "global_short": 1095.5813564984958,
+     "isolation": 36.261693952556925,
+     "assigned": 1269.6186824477304,
+     "unmet_network": 453.6764026003111,
+     "delivered": 815.9422798474193,
+     "mean_km": 1531.5120390783406
+    },
+    "coal": {
+     "need": 1014.8680253925829,
+     "supply": 968.9274974941532,
+     "local": 29.23488138990979,
+     "short_product": 196.29134647510867,
+     "unsold": 150.35081857667893,
+     "global_short": 45.940527898429735,
+     "isolation": 150.35081857667893,
+     "assigned": 818.576678917475,
+     "unmet_network": 351.5853899283958,
+     "delivered": 466.9912889890792,
+     "mean_km": 1145.7248182023022
+    },
+    "mil": {
+     "need": 0,
+     "assigned": 0,
+     "isolation": 0,
+     "unmet_network": 0,
+     "delivered": 0
+    }
+   },
+   "poa_sensitivity": [
+    {
+     "kappa_factor": 0.7,
+     "PoA": 1.002137396994825,
+     "ue_max_vc": 4.256964790059669
+    },
+    {
+     "kappa_factor": 0.5,
+     "PoA": 1.0000752009580731,
+     "ue_max_vc": 5.937813902108462
+    }
+   ],
+   "capitals_grain": {
+    "need": 423.90578015369204,
+    "alloc": 270.33681831177813,
+    "delivered": 195.15596039029788
+   },
+   "groups": {
+    "grain": [
+     [
+      1265,
+      1984,
+      [
+       "BNSR",
+       "BSSR",
+       "FER",
+       "RSFSR",
+       "TRANSCAUC",
+       "UKR"
+      ]
+     ],
+     [
+      0,
+      240,
+      [
+       "POLAND"
+      ]
+     ],
+     [
+      0,
+      74,
+      [
+       "FINLAND"
+      ]
+     ],
+     [
+      41,
+      4,
+      [
+       "ROMANIA"
+      ]
+     ],
+     [
+      0,
+      37,
+      [
+       "LITHUANIA"
+      ]
+     ],
+     [
+      0,
+      28,
+      [
+       "LATVIA"
+      ]
+     ],
+     [
+      0,
+      22,
+      [
+       "PRIAMUR"
+      ]
+     ],
+     [
+      0,
+      7,
+      [
+       "ESTONIA"
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       "CHINA"
+      ]
+     ],
+     [
+      0,
+      2,
+      [
+       "FER"
+      ]
+     ],
+     [
+      0,
+      1,
+      [
+       "TURKEY"
+      ]
+     ]
+    ],
+    "coal": [
+     [
+      718,
+      869,
+      [
+       "BSSR",
+       "RSFSR",
+       "UKR"
+      ]
+     ],
+     [
+      251,
+      100,
+      [
+       "POLAND"
+      ]
+     ],
+     [
+      0,
+      25,
+      [
+       "LATVIA"
+      ]
+     ],
+     [
+      0,
+      13,
+      [
+       "PRIAMUR"
+      ]
+     ],
+     [
+      0,
+      8,
+      [
+       "CHINA"
+      ]
+     ]
+    ]
+   }
+  },
+  "maxflow": [
+   {
+    "key": "grain_all",
+    "title": "Все зерновые районы года → Москва + Петроград",
+    "value": 714.0,
+    "need": 423.9,
+    "cut": [
+     [
+      "gomel",
+      "zhlobin",
+      42.0
+     ],
+     [
+      "roslavl",
+      "smolensk",
+      42.0
+     ],
+     [
+      "kaluga",
+      "msk",
+      84.0
+     ],
+     [
+      "kaluga",
+      "vyazma",
+      42.0
+     ],
+     [
+      "tula",
+      "msk",
+      210.0
+     ],
+     [
+      "ryazan",
+      "msk",
+      210.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      42.0
+     ],
+     [
+      "arzamas",
+      "msk",
+      42.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "south",
+    "title": "Юг: Новороссия, Левобережье, Дон, Кубань → Москва + Петроград",
+    "value": 462.0,
+    "need": 423.9,
+    "cut": [
+     [
+      "kiev",
+      "bakhmach",
+      84.0
+     ],
+     [
+      "kharkov",
+      "kursk",
+      210.0
+     ],
+     [
+      "kupyansk",
+      "valuyki",
+      42.0
+     ],
+     [
+      "millerovo",
+      "liski",
+      84.0
+     ],
+     [
+      "tsaritsyn",
+      "povorino",
+      42.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "blackearth",
+    "title": "Центральное Черноземье → Москва + Петроград",
+    "value": 714.0,
+    "need": 423.9,
+    "cut": [
+     [
+      "gomel",
+      "zhlobin",
+      42.0
+     ],
+     [
+      "roslavl",
+      "smolensk",
+      42.0
+     ],
+     [
+      "kaluga",
+      "msk",
+      84.0
+     ],
+     [
+      "kaluga",
+      "vyazma",
+      42.0
+     ],
+     [
+      "tula",
+      "msk",
+      210.0
+     ],
+     [
+      "ryazan",
+      "msk",
+      210.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      42.0
+     ],
+     [
+      "arzamas",
+      "msk",
+      42.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "volga",
+    "title": "Поволжье и Приуралье → Москва + Петроград",
+    "value": 462.0,
+    "need": 423.9,
+    "cut": [
+     [
+      "tambov",
+      "kozlov",
+      84.0
+     ],
+     [
+      "povorino",
+      "gryazi",
+      42.0
+     ],
+     [
+      "povorino",
+      "liski",
+      42.0
+     ],
+     [
+      "vyatka",
+      "bui",
+      42.0
+     ],
+     [
+      "ruzaevka",
+      "ryazan",
+      42.0
+     ],
+     [
+      "penza",
+      "ryazhsk",
+      84.0
+     ],
+     [
+      "tsaritsyn",
+      "likhaya",
+      42.0
+     ],
+     [
+      "tsaritsyn",
+      "tikhoretskaya",
+      42.0
+     ],
+     [
+      "arzamas",
+      "msk",
+      42.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "siberia",
+    "title": "Западная Сибирь → Москва + Петроград",
+    "value": 126.0,
+    "need": 423.9,
+    "cut": [
+     [
+      "vyatka",
+      "bui",
+      42.0
+     ],
+     [
+      "zlatoust",
+      "ufa",
+      84.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "donbass",
+    "title": "Донбасс → Москва + Петроград",
+    "value": 294.0,
+    "need": 334.1,
+    "cut": [
+     [
+      "dolinskaya",
+      "znamenka",
+      42.0
+     ],
+     [
+      "lozovaya",
+      "kharkov",
+      84.0
+     ],
+     [
+      "millerovo",
+      "liski",
+      84.0
+     ],
+     [
+      "popasnaya",
+      "kupyansk",
+      42.0
+     ],
+     [
+      "tsaritsyn",
+      "povorino",
+      42.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "grain_capped",
+    "title": "Все зерновые районы → столицы, с ограничением по излишкам (Q) и потребности (R)",
+    "value": 423.9,
+    "need": 423.9,
+    "cut": [],
+    "term": [
+     [
+      "сток",
+      "spb",
+      163.7
+     ],
+     [
+      "сток",
+      "msk",
+      260.2
+     ]
+    ]
+   },
+   {
+    "key": "famine_all",
+    "title": "Все районы с излишком → районы голода (зерна сколько угодно)",
+    "value": 481.3,
+    "need": 512.9,
+    "cut": [
+     [
+      "rtishchevo",
+      "saratov",
+      84.0
+     ],
+     [
+      "ruzaevka",
+      "simbirsk",
+      42.0
+     ],
+     [
+      "penza",
+      "syzran",
+      84.0
+     ],
+     [
+      "zlatoust",
+      "ufa",
+      84.0
+     ],
+     [
+      "kanash",
+      "kazan",
+      42.0
+     ]
+    ],
+    "term": [
+     [
+      "сток",
+      "nikolaev",
+      16.7
+     ],
+     [
+      "сток",
+      "ekaterinoslav",
+      16.7
+     ],
+     [
+      "сток",
+      "alexandrovsk",
+      20.0
+     ],
+     [
+      "сток",
+      "melitopol",
+      16.7
+     ],
+     [
+      "сток",
+      "kamyshin",
+      16.7
+     ],
+     [
+      "сток",
+      "tsaritsyn",
+      33.4
+     ],
+     [
+      "сток",
+      "chelyabinsk",
+      25.1
+     ]
+    ]
+   },
+   {
+    "key": "famine_siberia",
+    "title": "Западная Сибирь → районы голода (зерна сколько угодно)",
+    "value": 126.0,
+    "need": 512.9,
+    "cut": [
+     [
+      "tyumen",
+      "ekaterinburg",
+      42.0
+     ],
+     [
+      "kurgan",
+      "chelyabinsk",
+      84.0
+     ]
+    ],
+    "term": []
+   },
+   {
+    "key": "famine_siberia_q",
+    "title": "Западная Сибирь → районы голода (при заданных излишках Q)",
+    "value": 126.0,
+    "need": 512.9,
+    "cut": [
+     [
+      "tyumen",
+      "ekaterinburg",
+      42.0
+     ],
+     [
+      "kurgan",
+      "chelyabinsk",
+      84.0
+     ]
+    ],
+    "term": []
+   }
+  ],
+  "delays": {},
+  "calib": {
+   "kappa": 1.0,
+   "gamma": {
+    "grain": 0.4734879294931802,
+    "coal": 0.25809568170311836
+   },
+   "target_km": {
+    "grain": 1250.0,
+    "coal": 1000.0
+   }
+  }
+ }
+}

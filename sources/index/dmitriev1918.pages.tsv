@@ -1,0 +1,475 @@
+file_page	printed	printed_how	chars	cyr	wordlike	flags
+1	1	inferred	1379	358	0.31	noisy
+2	2	inferred	305	58	0.03	noisy
+3	3	inferred	6305	2933	0.04	noisy
+4	4	inferred	5679	3055	0.18	noisy
+5	5	inferred	4012	2143	0.22	noisy
+6	6	inferred	4517	2310	0.23	noisy
+7	7	inferred	4812	2361	0.43	noisy
+8	8	detected	4917	2646	0.22	noisy
+9	9	inferred	5138	2672	0.16	noisy
+10	10	detected	4954	2705	0.23	noisy
+11	11	detected	4887	2474	0.19	noisy
+12	12	detected	5457	2850	0.25	noisy
+13	13	detected	4984	3125	0.4	noisy
+14	14	detected	4476	2556	0.3	noisy
+15	15	detected	2751	1504	0.25	noisy
+16	16	detected	5901	2683	0.06	noisy
+17	17	inferred	4363	1864	0.09	noisy
+18	18	detected	6269	1774	0.27	table
+19	19	inferred	4769	2425	0.32	noisy
+20	20	detected	5457	1906	0.32	table
+21	21	detected	6270	2386	0.25	noisy
+22	22	detected	5734	2165	0.15	table
+23	23	detected	1614	775	0.07	noisy
+24	24	detected	236	153	0.78	
+25	25	detected	84	60	0.88	
+26	26	detected	5946	2766	0.14	noisy
+27	27	detected	5559	2926	0.12	noisy
+28	28	detected	153	92	0.83	
+29	29	detected	164	128	0.76	
+30	30	inferred	2609	1092	0.63	
+31	31	detected	1666	946	0.29	noisy
+32	32	detected	3347	1122	0.19	noisy
+33	33	detected	669	272	0.15	noisy
+34	34	detected	3958	644	0.25	table
+35	35	inferred	4385	2158	0.11	noisy
+36	36	detected	5050	2686	0.18	noisy
+37	37	detected	5109	2491	0.08	noisy
+38	38	detected	4940	2873	0.59	
+39	39	detected	6326	2725	0.13	noisy
+40	40	detected	5150	2794	0.18	noisy
+41	41	detected	7127	2932	0.04	noisy
+42	42	detected	2617	1372	0.24	noisy
+43	43	detected	3597	1709	0.05	noisy
+44	44	detected	6233	2305	0.17	noisy
+45	45	detected	3325	1951	0.52	noisy
+46	46	detected	4155	1940	0.19	noisy
+47	47	detected	4714	1686	0.08	noisy
+48	48	detected	4020	1775	0.08	noisy
+49	49	detected	5804	2747	0.07	noisy
+50	50	detected	625	355	0.28	noisy
+51	51	inferred	1285	534	0.11	noisy
+52	52	detected	3319	1508	0.26	noisy
+53	53	detected	961	493	0.13	noisy
+54	54	detected	5604	2824	0.18	noisy
+55	55	inferred	1454	1101	0.81	
+56	56	detected	5994	2890	0.24	noisy
+57	57	detected	674	401	0.21	noisy
+58	58	detected	1402	734	0.14	noisy
+59	59	inferred	4026	1381	0.14	noisy
+60	60	detected	606	345	0.24	noisy
+61	61	detected	856	381	0.19	noisy
+62	62	detected	5390	2726	0.16	noisy
+63	63	detected	1296	578	0.09	noisy
+64	64	detected	6790	3381	0.21	noisy
+65	65	detected	1482	690	0.13	noisy
+66	66	inferred	5151	2456	0.12	noisy
+67	67	detected	5817	2755	0.12	noisy
+68	68	detected	5586	2805	0.27	noisy
+69	69	detected	5419	2585	0.11	noisy
+70	70	detected	5349	2684	0.12	noisy
+71	71	detected	5705	2972	0.19	noisy
+72	72	detected	5286	2796	0.16	noisy
+73	73	detected	2766	1545	0.18	noisy
+74	74	detected	5266	2715	0.16	noisy
+75	75	detected	2941	1400	0.16	noisy
+76	76	detected	2882	1444	0.15	noisy
+77	77	detected	33	19	0.8	empty
+78	78	inferred	5535	2628	0.19	noisy
+79	79	detected	2311	1194	0.16	noisy
+80	80	detected	2859	1586	0.17	noisy
+81	81	detected	3358	1597	0.14	noisy
+82	82	detected	2625	1362	0.2	noisy
+83	83	detected	5557	3044	0.36	noisy
+84	84	detected	6513	2927	0.14	noisy
+85	85	detected	6744	2579	0.14	noisy
+86	86	detected	5711	3450	0.57	
+87	87	detected	6178	3253	0.48	noisy
+88	88	detected	5362	3768	0.77	
+89	89	detected	3470	2192	0.39	noisy
+90	90	inferred	3156	1401	0.12	noisy
+91	91	detected	2812	1402	0.19	noisy
+92	92	detected	3011	1472	0.11	noisy
+93	93	inferred	100	83	0.86	
+94	94	detected	7277	3366	0.1	noisy
+95	95	detected	3693	1787	0.07	noisy
+96	96	detected	3535	1664	0.1	noisy
+97	97	detected	402	207	0.91	
+98	98	detected	7211	3761	0.37	noisy
+99	99	detected	3124	2166	0.81	
+100	100	detected	5138	3933	0.79	
+101	101	detected	5562	3209	0.37	noisy
+102	102	detected	2949	1205	0.31	noisy
+103	103	detected	3837	1685	0.11	noisy
+104	104	detected	6493	3794	0.53	noisy
+105	105	detected	3855	2113	0.15	noisy
+106	106	detected	106	68	0.69	
+107	107	detected	3867	1890	0.11	noisy
+108	108	detected	67	45	0.78	
+109	109	detected	2009	843	0.11	noisy
+110	110	inferred	3781	2022	0.19	noisy
+111	111	detected	5091	2706	0.17	noisy
+112	112	detected	2885	1413	0.1	noisy
+113	113	inferred	4401	1872	0.27	noisy
+114	114	detected	5647	2758	0.22	noisy
+115	115	detected	5657	2613	0.29	noisy
+116	116	detected	1972	902	0.39	noisy
+117	117	detected	5346	1808	0.22	noisy
+118	118	detected	2454	1202	0.24	noisy
+119	119	detected	6311	2645	0.36	table
+120	120	detected	5467	3228	0.53	noisy
+121	121	detected	5995	2886	0.22	noisy
+122	122	detected	2058	1198	0.3	noisy
+123	123	detected	3986	2043	0.2	noisy
+124	124	detected	5287	2450	0.19	noisy
+125	125	detected	2022	1431	0.66	
+126	126	detected	4378	2718	0.46	noisy
+127	127	detected	4550	2683	0.25	noisy
+128	128	detected	744	530	0.82	
+129	129	detected	541	329	0.53	noisy
+130	130	detected	8573	2783	0.06	noisy
+131	131	detected	367	161	0.85	
+132	132	detected	7522	3504	0.05	noisy
+133	133	detected	808	547	0.74	
+134	134	detected	8299	3268	0.05	noisy
+135	135	detected	958	601	0.76	
+136	136	detected	7152	3190	0.07	noisy
+137	137	detected	5238	2530	0.14	noisy
+138	138	detected	6368	2171	0.1	table
+139	139	detected	5909	2538	0.22	table
+140	140	detected	455	263	0.67	
+141	141	detected	3622	1424	0.09	noisy
+142	142	detected	261	142	0.6	
+143	143	detected	4581	1697	0.36	table
+144	144	detected	2705	770	0.12	noisy
+145	145	inferred	301	179	0.42	noisy
+146	146	detected	4024	1760	0.05	noisy
+147	147	detected	3813	1942	0.19	noisy
+148	148	detected	133	83	1.0	
+149	149	detected	70	38	1.0	
+150	150	detected	5862	3641	0.35	noisy
+151	151	detected	50	31	0.83	
+152	152	detected	178	115	0.7	
+153	153	detected	2647	1283	0.23	noisy
+154	154	detected	210	97	0.81	
+155	155	detected	5042	2787	0.18	noisy
+156	156	detected	337	246	0.82	
+157	157	detected	158	112	0.87	
+158	158	detected	5673	2788	0.06	noisy
+159	159	detected	162	115	0.83	
+160	160	detected	5645	2901	0.12	noisy
+161	161	detected	3243	1567	0.13	noisy
+162	162	detected	6464	3275	0.17	noisy
+163	163	inferred	2906	1520	0.17	noisy
+164	164	detected	2571	1270	0.33	noisy
+165	165	detected	2714	1581	0.2	noisy
+166	166	detected	5063	2810	0.22	noisy
+167	167	detected	3181	1644	0.12	noisy
+168	168	detected	5671	2667	0.11	noisy
+169	169	detected	3087	1669	0.29	noisy
+170	170	detected	74	54	0.7	
+171	171	inferred	2863	1703	0.35	noisy
+172	172	detected	2800	1408	0.13	noisy
+173	173	detected	2173	1301	0.28	noisy
+174	174	detected	5523	3122	0.4	noisy
+175	175	detected	6074	3134	0.22	noisy
+176	176	detected	7194	1994	0.08	noisy
+177	177	detected	487	175	0.38	noisy
+178	178	detected	6517	3097	0.17	noisy
+179	179	inferred	3062	1617	0.19	noisy
+180	180	detected	5594	1599	0.19	table
+181	181	inferred	168	123	0.85	
+182	182	detected	246	161	0.59	
+183	183	detected	127	85	0.92	
+184	184	detected	150	103	1.0	
+185	185	detected	368	225	0.85	
+186	186	detected	120	85	0.91	
+187	187	detected	65	46	0.86	
+188	188	detected	3166	1537	0.2	noisy
+189	189	detected	88	67	0.88	
+190	190	detected	62	41	0.71	
+191	191	detected	287	176	0.92	
+192	192	detected	123	75	0.67	
+193	193	detected	3481	1949	0.37	noisy
+194	194	detected	4830	1610	0.2	noisy
+195	195	detected	467	196	0.74	
+196	196	detected	81	58	0.67	
+197	197	inferred	115	91	0.93	
+198	198	detected	4151	1898	0.07	noisy
+199	199	inferred	5920	1934	0.13	table
+200	200	inferred	80	45	0.83	
+201	201	detected	3282	1554	0.05	noisy
+202	202	inferred	142	107	0.71	
+203	203	detected	3333	1508	0.14	noisy
+204	204	detected	5429	2824	0.19	noisy
+205	205	detected	3085	1519	0.1	noisy
+206	206	detected	3052	1592	0.2	noisy
+207	207	detected	173	113	0.79	
+208	208	detected	157	116	1.0	
+209	209	detected	5759	2730	0.06	noisy
+210	210	detected	2403	1108	0.1	noisy
+211	211	inferred	137	108	0.74	
+212	212	detected	5861	2584	0.09	noisy
+213	213	inferred	181	135	0.78	
+214	214	detected	5974	2977	0.12	noisy
+215	215	inferred	72	58	0.75	
+216	216	detected	5500	2758	0.11	noisy
+217	217	detected	3063	1402	0.05	noisy
+218	218	detected	4340	2647	0.41	noisy
+219	219	inferred	51	41	1.0	
+220	220	detected	5784	2720	0.09	noisy
+221	221	inferred	51	41	1.0	
+222	222	detected	2236	1510	0.47	noisy
+223	223	detected	3464	1779	0.11	noisy
+224	223	inferred	2922	1368	0.07	noisy
+225	224	inferred	660	125	0.18	noisy
+226	225	detected	3716	1907	0.08	noisy
+227	226	detected	311	203	0.61	
+228	227	detected	3291	1513	0.07	noisy
+229	228	detected	5208	2574	0.09	noisy
+230	229	detected	6999	3006	0.23	noisy
+231	230	detected	126	74	0.92	
+232	231	detected	55	31	1.0	
+233	232	inferred	117	70	0.93	
+234	233	detected	153	96	0.94	
+235	234	detected	1064	735	0.77	
+236	235	detected	6276	2607	0.11	noisy
+237	236	detected	705	481	0.74	
+238	237	detected	408	236	0.82	
+239	238	inferred	3033	1602	0.23	noisy
+240	239	detected	3189	1759	0.27	noisy
+241	240	detected	492	288	0.8	
+242	241	detected	9027	2285	0.18	table
+243	242	detected	682	455	0.82	
+244	243	detected	3173	1388	0.08	noisy
+245	244	detected	161	103	0.81	
+246	245	detected	165	105	0.92	
+247	246	detected	3044	1502	0.12	noisy
+248	247	detected	3773	1699	0.06	noisy
+249	248	detected	2903	1356	0.1	noisy
+250	249	detected	3278	1734	0.15	noisy
+251	250	detected	2824	1459	0.15	noisy
+252	251	detected	102	72	0.67	
+253	252	detected	7426	2637	0.04	noisy
+254	253	detected	278	145	0.67	
+255	254	detected	6916	2728	0.06	noisy
+256	255	detected	2800	1307	0.14	noisy
+257	256	inferred	6794	3269	0.17	noisy
+258	257	detected	3212	2020	0.75	
+259	258	detected	6304	3207	0.21	noisy
+260	259	detected	6911	2895	0.1	noisy
+261	260	detected	3071	1420	0.07	noisy
+262	261	detected	72	49	0.86	
+263	262	detected	107	65	0.83	
+264	263	detected	4447	2044	0.05	noisy
+265	264	detected	3928	1847	0.05	noisy
+266	265	detected	3339	1534	0.13	noisy
+267	266	detected	5885	2680	0.07	noisy
+268	267	inferred	113	60	0.17	noisy
+269	268	detected	7833	4044	0.62	
+270	269	detected	155	84	0.75	
+271	270	detected	123	80	0.82	
+272	271	detected	38	24	1.0	empty
+273	272	detected	7726	2479	0.14	noisy
+274	273	detected	5548	1475	0.13	noisy
+275	274	inferred	5814	1817	0.09	noisy
+276	275	detected	2633	775	0.16	table
+277	276	inferred	5744	2573	0.15	noisy
+278	277	detected	193	106	0.76	
+279	278	detected	5642	2468	0.2	table
+280	279	detected	223	133	0.49	noisy
+281	280	inferred	6088	2581	0.13	noisy
+282	281	detected	66	47	0.83	
+283	282	inferred	2693	1324	0.16	noisy
+284	283	inferred	356	212	0.53	noisy
+285	284	detected	5197	2707	0.18	noisy
+286	285	detected	243	147	0.8	
+287	286	detected	6089	3589	0.39	noisy
+288	287	inferred	162	130	0.76	
+289	288	detected	5738	2626	0.08	noisy
+290	289	detected	242	121	1.0	
+291	290	detected	5255	1834	0.16	noisy
+292	291	detected	5285	2627	0.15	noisy
+293	292	inferred	291	75	0.27	noisy
+294	293	detected	5537	2736	0.09	noisy
+295	294	detected	5492	2347	0.23	noisy
+296	295	detected	331	164	0.79	
+297	296	detected	2575	1335	0.14	noisy
+298	297	detected	178	134	0.84	
+299	298	detected	6245	1777	0.13	noisy
+300	299	detected	65	38	0.83	
+301	300	detected	5623	1787	0.15	noisy
+302	301	detected	3035	1871	0.34	noisy
+303	302	detected	3345	1682	0.12	noisy
+304	303	inferred	4091	1921	0.11	noisy
+305	304	detected	6608	2659	0.09	noisy
+306	305	inferred	131	96	0.75	
+307	306	detected	7548	1401	0.11	noisy
+308	307	detected	2663	1306	0.15	noisy
+309	308	inferred	5787	2853	0.1	noisy
+310	309	detected	2740	1359	0.11	noisy
+311	310	detected	5387	2449	0.06	noisy
+312	311	detected	24	10	1.0	empty
+313	312	detected	2924	1231	0.51	noisy
+314	313	detected	51	31	1.0	
+315	314	detected	5703	1323	0.09	noisy
+316	315	detected	4327	1601	0.13	table
+317	316	detected	3570	1543	0.08	noisy
+318	317	inferred	65	54	0.8	
+319	318	detected	5357	2572	0.09	noisy
+320	319	detected	2404	1188	0.09	noisy
+321	320	detected	5500	1650	0.1	noisy
+322	321	detected	4263	1854	0.17	noisy
+323	322	detected	7837	2941	0.04	noisy
+324	323	detected	5292	2341	0.09	noisy
+325	324	detected	8824	2089	0.04	table
+326	325	detected	151	94	0.93	
+327	326	detected	7514	3462	0.04	noisy
+328	327	inferred	93	50	0.29	noisy
+329	328	detected	120	86	1.0	
+330	329	detected	6451	3446	0.35	noisy
+331	330	inferred	29	22	0.8	empty
+332	331	detected	2171	1047	0.07	noisy
+333	332	inferred	4014	1927	0.05	noisy
+334	333	detected	5618	2800	0.09	noisy
+335	334	detected	7963	3146	0.05	noisy
+336	335	detected	8258	3426	0.04	noisy
+337	336	detected	5106	2270	0.05	noisy
+338	337	detected	5427	2531	0.1	noisy
+339	338	detected	5542	2751	0.08	noisy
+340	339	detected	5033	2807	0.43	noisy
+341	340	detected	5623	2677	0.15	noisy
+342	341	detected	6402	2811	0.06	noisy
+343	342	detected	6126	2648	0.07	noisy
+344	343	detected	137	90	0.8	
+345	344	detected	5858	2244	0.1	table
+346	345	detected	6063	2819	0.1	noisy
+347	346	inferred	86	71	0.75	
+348	347	detected	5133	3153	0.29	noisy
+349	348	detected	2799	1308	0.07	noisy
+350	349	detected	5328	2690	0.17	noisy
+351	350	detected	5933	3273	0.28	noisy
+352	351	detected	5542	2621	0.08	noisy
+353	352	detected	6859	3233	0.2	noisy
+354	353	detected	5709	3808	0.56	
+355	354	detected	5990	2901	0.17	noisy
+356	355	detected	5801	3272	0.34	noisy
+357	356	detected	5525	3293	0.29	noisy
+358	357	detected	5330	3495	0.41	noisy
+359	358	inferred	6490	3497	0.57	
+360	359	detected	5795	3874	0.59	
+361	360	detected	5622	3248	0.44	noisy
+362	361	detected	6064	3631	0.49	noisy
+363	362	detected	6080	3735	0.54	noisy
+364	363	detected	5406	3847	0.7	
+365	364	detected	5650	3577	0.46	noisy
+366	365	detected	5926	3941	0.79	
+367	366	detected	5538	4001	0.77	
+368	367	inferred	5749	4168	0.79	
+369	368	detected	5398	3745	0.73	
+370	369	detected	6137	3264	0.38	noisy
+371	370	detected	2388	1091	0.2	noisy
+372	371	detected	3272	1718	0.14	noisy
+373	372	inferred	3011	1438	0.12	noisy
+374	373	detected	35	20	1.0	empty
+375	374	inferred	471	266	0.79	
+376	375	detected	216	117	0.93	
+377	376	detected	65	42	1.0	
+378	377	detected	564	356	0.82	
+379	378	detected	255	162	0.78	
+380	379	detected	496	302	0.83	
+381	380	detected	103	72	0.82	
+382	381	detected	2774	754	0.18	noisy
+383	382	detected	5283	1733	0.16	noisy
+384	383	detected	1995	1013	0.19	noisy
+385	384	detected	1130	591	0.13	noisy
+386	385	detected	1263	546	0.13	noisy
+387	386	detected	345	190	0.74	
+388	387	detected	710	418	0.78	
+389	388	detected	257	132	0.81	
+390	389	detected	2984	1533	0.16	noisy
+391	390	detected	3921	1627	0.18	noisy
+392	391	detected	1949	1041	0.17	noisy
+393	392	inferred	3998	2006	0.1	noisy
+394	393	detected	5303	2717	0.16	noisy
+395	394	detected	5972	2685	0.1	noisy
+396	395	detected	5451	2803	0.08	noisy
+397	396	detected	5457	2696	0.1	noisy
+398	397	detected	5173	2651	0.12	noisy
+399	398	detected	2603	1293	0.14	noisy
+400	399	detected	5671	2792	0.09	noisy
+401	400	detected	5592	2699	0.12	noisy
+402	401	detected	5703	2712	0.07	noisy
+403	402	detected	5300	2675	0.13	noisy
+404	403	detected	8681	3606	0.07	noisy
+405	404	detected	7262	3422	0.08	noisy
+406	405	detected	134	101	0.79	
+407	406	detected	6881	3507	0.1	noisy
+408	407	detected	6878	3017	0.12	noisy
+409	408	detected	7350	3272	0.04	noisy
+410	409	detected	8003	3491	0.08	noisy
+411	410	detected	7757	3502	0.04	noisy
+412	411	detected	55	37	1.0	
+413	412	detected	3978	1858	0.05	noisy
+414	413	detected	5646	2804	0.26	noisy
+415	414	detected	4449	2748	0.39	noisy
+416	415	detected	133	88	0.78	
+417	416	detected	5534	3091	0.43	noisy
+418	417	inferred	3854	327	0.08	noisy
+419	417	detected	6254	3031	0.16	noisy
+420	418	detected	5491	2741	0.16	noisy
+421	419	detected	6006	2737	0.08	noisy
+422	420	detected	1019	503	0.16	noisy
+423	421	inferred	3577	1920	0.21	noisy
+424	422	detected	5880	3235	0.32	noisy
+425	423	detected	2495	1299	0.19	noisy
+426	424	detected	6535	2804	0.41	table
+427	425	detected	5229	2607	0.1	noisy
+428	426	detected	5975	2717	0.09	noisy
+429	427	detected	7327	3010	0.1	table
+430	428	detected	7293	3594	0.26	noisy
+431	429	detected	7089	3558	0.16	noisy
+432	430	detected	7005	3403	0.12	noisy
+433	431	detected	7427	2970	0.11	table
+434	432	detected	6887	3470	0.11	noisy
+435	433	detected	6973	3419	0.1	noisy
+436	434	detected	7304	3384	0.07	noisy
+437	435	inferred	7189	3482	0.11	noisy
+438	436	detected	6982	2347	0.09	table
+439	437	detected	7078	3511	0.15	noisy
+440	438	inferred	7390	3384	0.04	noisy
+441	439	detected	7699	3560	0.05	noisy
+442	440	detected	7446	3368	0.15	noisy
+443	441	inferred	4805	1917	0.57	table
+444	442	inferred	11425	1512	0.35	table
+445	443	inferred	4315	1565	0.68	table
+446	444	inferred	4661	633	0.49	table
+447	445	detected	6265	918	0.38	table
+448	446	detected	10186	1129	0.17	table
+449	447	detected	9377	954	0.07	table
+450	448	detected	7487	658	0.19	table
+451	449	detected	10100	929	0.21	table
+452	450	detected	9176	566	0.17	table
+453	451	detected	7125	489	0.19	table
+454	452	detected	14215	746	0.33	table
+455	453	detected	9449	878	0.25	table
+456	454	detected	8169	421	0.16	table
+457	455	detected	9212	956	0.28	table
+458	456	detected	7976	1309	0.37	table
+459	457	detected	5998	1120	0.49	table
+460	458	detected	6401	949	0.26	table
+461	459	detected	7476	803	0.26	table
+462	460	detected	4706	530	0.35	table
+463	461	detected	6776	788	0.39	table
+464	462	detected	5429	873	0.2	table
+465	463	inferred	9169	766	0.52	table
+466	464	inferred	11837	945	0.54	table
+467	465	detected	6381	1922	0.5	table
+468	466	inferred	5518	3791	0.76	
+469	467	detected	9616	2925	0.61	table
+470	468	detected	10319	3076	0.58	table
+471	469	detected	11132	3000	0.54	table
+472	470	detected	5652	1753	0.52	table
+473	471	inferred	6033	1662	0.39	table,toc
+474	472	inferred	4487	1087	0.26	table

@@ -1,0 +1,421 @@
+file_page	printed	printed_how	chars	cyr	wordlike	flags
+1			521	140	0.25	noisy
+2			5991	1843	0.71	table,toc
+3			8258	2383	0.73	table
+4			7167	3974	0.78	
+5			12948	5503	0.78	
+6			7476	3788	0.8	
+7			9282	4835	0.8	
+8			11165	4912	0.74	table
+9			14345	4916	0.72	
+10			2819	1649	0.71	
+11			9084	4565	0.77	
+12			10954	5078	0.76	
+13			11839	5252	0.77	
+14			11539	3322	0.75	table
+15			18007	4018	0.71	table
+16			11660	3285	0.74	table
+17			10684	5464	0.77	
+18			14001	3739	0.67	table
+19			19771	3071	0.63	table
+20			10387	3893	0.74	table
+21			13801	2918	0.76	table
+22			15510	2558	0.75	table
+23			13543	3715	0.75	table
+24			14587	2528	0.7	table
+25			17798	3156	0.76	table
+26			9185	5466	0.77	toc
+27			12695	3923	0.71	table,toc
+28			14706	3638	0.75	table
+29			12873	4637	0.73	
+30			11832	2767	0.64	table
+31			8304	4084	0.75	
+32			13348	3124	0.71	table
+33			12771	2760	0.73	table
+34			14937	1125	0.7	table
+35			13985	3080	0.73	table
+36			18031	3506	0.71	table
+37			10768	2387	0.66	table
+38			14035	2014	0.68	table
+39			14126	3072	0.68	table
+40			14044	2428	0.68	table
+41			9494	4380	0.77	
+42			26229	3289	0.65	table
+43			19526	2441	0.74	table
+44			14446	1174	0.71	table
+45			19731	2823	0.63	table
+46			20802	2173	0.71	table
+47			23101	3584	0.72	table
+48			49988	2546	0.4	table
+49			22322	2191	0.61	table
+50			7612	4443	0.76	
+51			14100	3618	0.73	table
+52			33790	3729	0.69	table
+53			16161	3640	0.68	table
+54			21257	2604	0.67	table
+55			24813	3305	0.62	table
+56			28788	1855	0.49	table
+57			25006	1818	0.54	table
+58			14785	4708	0.79	table
+59			17756	4350	0.72	table
+60			13474	3375	0.65	table
+61			31170	2101	0.64	table
+62			17013	4375	0.72	table
+63			14114	3162	0.65	table
+64			14931	1095	0.66	table
+65			9438	4107	0.79	
+66			17743	2964	0.74	table
+67			10784	3066	0.72	table
+68			36759	2815	0.63	table
+69			15883	3724	0.72	table
+70			11897	2673	0.74	table
+71			12751	4777	0.71	table
+72			11865	4641	0.72	table
+73			12614	4843	0.74	
+74			14474	4119	0.69	table
+75			13000	815	0.6	table
+76			28540	779	0.56	table
+77			527	201	0.72	
+78			17675	1272	0.62	table
+79			50419	374	0.13	table
+80			33921	1485	0.5	table
+81	9	inferred	19524	302	0.31	table
+82	10	inferred	1175	595	0.69	
+83	11	inferred	499	195	0.59	
+84	12	inferred	16103	2361	0.51	table
+85	13	detected	10171	1557	0.55	table
+86	14	inferred	187	116	0.67	
+87	15	inferred	17391	1554	0.87	table
+88	16	inferred	757	264	0.45	noisy
+89	17	inferred	16514	1225	0.72	table
+90	18	inferred	8798	1361	0.66	table
+91	19	inferred	3210	1087	0.34	noisy
+92	20	detected	20242	1273	0.77	table
+93	21	detected	26440	323	0.25	table
+94	22	detected	20093	1153	0.7	table
+95	23	detected	18180	316	0.26	table
+96	24	detected	21544	1229	0.72	table
+97	25	detected	32904	326	0.3	table
+98	26	detected	12361	1172	0.83	table
+99	27	inferred	16297	272	0.34	table
+100	28	inferred	16359	1080	0.61	table
+101	29	inferred	20008	292	0.27	table
+102	30	inferred	17297	1080	0.69	table
+103	31	detected	19600	353	0.29	table
+104	32	detected	15011	1090	0.76	table
+105	33	detected	12748	290	0.36	table
+106	34	inferred	13072	1019	0.82	table
+107	35	detected	15307	304	0.28	table
+108	36	detected	13469	982	0.72	table
+109	37	detected	9022	287	0.37	table
+110	38	detected	20823	1064	0.61	table
+111	39	detected	16158	343	0.26	table
+112	40	inferred	12257	907	0.74	table
+113	41	detected	19124	327	0.21	table
+114	42	detected	11189	982	0.74	table
+115	43	detected	10487	254	0.46	table
+116	44	inferred	3185	57	0.03	noisy
+117	45	detected	9639	289	0.4	table
+118	46	inferred	4730	1379	0.6	table
+119	47	inferred	1146	486	0.56	
+120	48	inferred	20532	1192	0.64	table
+121	49	inferred	37380	569	0.01	table
+122	50	inferred	566	308	0.75	
+123	51	inferred	42860	1574	0.54	table
+124	52	inferred	119893	689	0.14	table
+125	53	inferred	23377	1291	0.63	table
+126	54	inferred	625	312	0.76	
+127	56	inferred	28733	1460	0.64	table
+128	57	inferred	33671	1394	0.49	table
+129	58	inferred	2215	493	0.53	table
+130	59	inferred	39413	1556	0.54	table
+131	60	inferred	427	246	0.64	
+132	61	inferred	80500	1445	0.31	table
+133	62	inferred	32054	588	0.21	table
+134	63	inferred	723	366	0.75	
+135	64	inferred	1337	744	0.64	
+136			33902	1671	0.54	table
+137			33684	561	0.24	table
+138	7	inferred	2657	1470	0.78	
+139	8	inferred	34512	1463	0.46	table
+140	9	inferred	33943	1392	0.57	table
+141	10	inferred	81242	629	0.15	table
+142	11	inferred	936	630	0.81	
+143	12	inferred	39463	2391	0.0	table
+144	13	inferred	77507	2878	0.0	table
+145			14572	440	0.26	table
+146	83	inferred	81703	1429	0.0	table
+147	84	inferred	29968	515	0.17	table
+148	85	inferred	13120	487	0.01	noisy
+149	86	inferred	817	334	0.7	
+150	87	inferred	14921	1249	0.68	table
+151	88	inferred	15683	245	0.36	table
+152	89	inferred	18422	1410	0.58	table
+153	90	inferred	101026	669	0.25	table
+154	91	inferred	668	330	0.69	
+155	92	detected	28532	1313	0.43	table
+156	93	detected	46393	630	0.21	table
+157	94	inferred	16642	1008	0.4	table
+158	95	detected	10084	470	0.29	table
+159	96	detected	37917	1442	0.53	table
+160	97	inferred	34310	1157	0.02	table
+161	98	inferred	28065	1203	0.36	table
+162	99	detected	18841	547	0.29	table
+163	100	inferred	1777	881	0.76	
+164	101	inferred	2847	1676	0.75	
+165	102	inferred	20954	1335	0.59	table
+166	103	inferred	59189	589	0.19	table
+167	104	inferred	25801	1440	0.48	table
+168	107	inferred	2553	1439	0.77	
+169	108	detected	25451	1660	0.52	table
+170	109	inferred	1244	515	0.74	
+171	110	detected	19048	1282	0.66	table
+172	111	inferred	24619	272	0.11	table
+173	112	inferred	12937	1130	0.6	table
+174	113	inferred	6202	317	0.0	noisy
+175	114	inferred	14097	1303	0.68	table
+176	115	inferred	33756	319	0.19	table
+177	116	inferred	14861	1141	0.61	table
+178	117	inferred	30391	348	0.12	table
+179	118	detected	16951	1353	0.62	table
+180	119	detected	22232	263	0.13	table
+181	120	inferred	13206	1172	0.62	table
+182	121	detected	16022	236	0.17	table
+183	122	detected	19174	1319	0.63	table
+184	123	inferred	23104	323	0.13	table
+185	124	inferred	12416	1122	0.67	table
+186	125	inferred	26606	1073	0.0	table
+187	126	detected	21753	1332	0.65	table
+188	127	detected	9077	1181	0.62	table
+189	128	inferred	1076	482	0.7	
+190	129	inferred	18715	1457	0.59	table
+191	130	inferred	32428	345	0.17	table
+192	131	inferred	16541	1406	0.69	table
+193	132	inferred	18494	302	0.3	table
+194	133	inferred	20298	1527	0.61	table
+195	137	inferred	5898	1802	0.73	table
+196	138	inferred	11513	1054	0.75	table
+197	139	inferred	25066	266	0.26	table
+198	140	inferred	794	416	0.71	
+199	141	inferred	13975	1367	0.74	table
+200	142	inferred	16181	243	0.15	table
+201	143	inferred	19505	1495	0.65	table
+202	144	inferred	587	227	0.77	toc
+203	145	inferred	3570	1941	0.72	toc
+204	146	detected	17431	1227	0.6	table,toc
+205	147	detected	23150	391	0.13	table
+206	148	detected	22563	1205	0.59	table,toc
+207	149	detected	28042	328	0.11	table
+208	150	inferred	21596	1218	0.5	table,toc
+209	151	detected	36147	335	0.16	table
+210	152	detected	42734	1737	0.52	table,toc
+211	153	inferred	2278	1048	0.76	
+212	154	inferred	14532	1193	0.7	table
+213	155	inferred	49924	431	0.32	table
+214	156	detected	13592	1088	0.7	table
+215	157	detected	21198	435	0.59	table
+216	158	inferred	17728	1162	0.67	table
+217	159	detected	36712	451	0.33	table
+218	160	inferred	2700	1058	0.75	
+219	162	detected	11530	1290	0.67	table
+220	163	detected	16240	1233	0.71	table
+221	164	detected	18754	1406	0.53	table
+222	165	inferred	13144	849	0.6	table
+223	166	detected	5081	2319	0.82	
+224	167	detected	6397	3074	0.81	
+225	168	detected	34805	446	0.09	table,toc
+226	169	inferred	1304	570	0.69	
+227	170	inferred	892	487	0.64	
+228	172	detected	11905	1037	0.59	table
+229	173	detected	48063	265	0.16	table
+230	174	inferred	13340	1092	0.57	table
+231	175	inferred	44771	338	0.09	table
+232	176	detected	12738	1078	0.57	table
+233	177	inferred	14224	163	0.11	table
+234	178	inferred	17047	1068	0.59	table
+235	179	inferred	23767	257	0.06	table
+236	180	detected	11234	1112	0.65	table
+237	181	detected	41650	245	0.12	table
+238	182	detected	13232	1140	0.61	table
+239	183	detected	13613	265	0.15	table
+240	184	detected	11747	1039	0.62	table
+241	185	detected	19043	243	0.08	table
+242	186	detected	14193	1039	0.59	table
+243	187	detected	17024	224	0.11	table
+244	188	detected	13289	1160	0.6	table
+245	189	inferred	13426	254	0.21	table
+246	190	inferred	11922	1079	0.58	table
+247	191	detected	12740	92	0.03	table
+248	192	inferred	15364	1154	0.46	table
+249	193	inferred	12439	135	0.12	table
+250	194	inferred	14056	1063	0.59	table
+251	195	inferred	11710	200	0.17	table
+252	196	detected	15930	1121	0.51	table
+253	197	detected	12394	278	0.21	table
+254	198	detected	13630	1054	0.58	table
+255	199	detected	12408	188	0.2	table
+256	200	detected	13953	1022	0.58	table
+257	201	detected	12827	189	0.12	table
+258	202	detected	14406	1079	0.59	table
+259	203	inferred	28785	261	0.07	table
+260	204	detected	13249	1112	0.6	table
+261	205	inferred	22192	251	0.1	table
+262	206	inferred	16393	1149	0.55	table
+263	207	inferred	21803	304	0.08	table
+264	208	detected	11845	1070	0.64	table
+265	209	detected	21706	248	0.08	table
+266	210	inferred	10420	1058	0.63	table
+267	211	detected	9844	189	0.19	table
+268	212	inferred	1379	894	0.74	
+269	213	inferred	28155	1304	0.37	table
+270	214	inferred	47285	869	0.1	table
+271	215	inferred	26036	1236	0.35	table
+272	216	inferred	48646	1077	0.02	table
+273	217	inferred	22442	1169	0.48	table
+274	218	inferred	930	455	0.69	
+275	219	inferred	14354	1113	0.71	table
+276	220	inferred	29252	360	0.11	table
+277	222	inferred	2254	882	0.69	
+278	223	inferred	11610	1293	0.66	table
+279	224	inferred	19424	413	0.55	table
+280	225	inferred	757	386	0.76	
+281	226	inferred	18663	1288	0.55	table
+282			56507	615	0.24	table
+283	232	inferred	1434	553	0.64	
+284	233	inferred	9007	2932	0.79	table
+285	234	inferred	3056	1550	0.77	
+286	235	inferred	19042	1593	0.6	table
+287	236	inferred	1806	723	0.7	
+288	237	inferred	537	273	0.55	
+289	238	inferred	32728	1490	0.39	table
+290	239	inferred	313	153	0.64	
+291	240	inferred	18845	1264	0.5	table
+292	241	inferred	810	384	0.66	
+293	242	detected	15354	1431	0.7	table
+294	243	detected	11070	403	0.6	table
+295	244	detected	20039	1347	0.63	table
+296	245	detected	10650	408	0.54	table
+297	246	detected	15142	1347	0.7	table
+298	247	detected	14481	389	0.59	table
+299	248	detected	16053	1361	0.69	table
+300	249	detected	12790	415	0.63	table
+301	250	detected	13204	1279	0.66	table
+302	251	detected	9947	355	0.54	table
+303	252	inferred	0	0	0.0	empty
+304	253	inferred	1038	595	0.69	
+305	254	detected	13050	1268	0.77	table
+306	255	detected	6803	78	0.44	table
+307	256	inferred	0	0	0.0	empty
+308	257	inferred	958	549	0.71	
+309	258	detected	16548	1229	0.64	table
+310	259	detected	10523	411	0.68	table
+311	260	detected	14057	1342	0.65	table
+312	261	detected	10482	336	0.6	table
+313	262	inferred	10492	1331	0.67	table
+314	263	detected	17074	377	0.53	table
+315	264	detected	16651	1432	0.7	table,toc
+316	265	detected	16307	411	0.5	table
+317	266	detected	19510	1338	0.63	table,toc
+318	267	detected	20338	421	0.6	table
+319	268	detected	15622	1365	0.63	table
+320	269	detected	15369	444	0.5	table
+321	270	detected	18802	1323	0.64	table
+322	271	detected	8943	320	0.62	table
+323	272	detected	19022	1312	0.64	table
+324	273	detected	14563	388	0.55	table
+325	274	detected	14993	1314	0.67	table
+326	275	detected	10457	329	0.6	table
+327	276	detected	14934	1270	0.65	table,toc
+328	277	detected	13638	426	0.59	table
+329	278	detected	15862	1280	0.69	table,toc
+330	279	detected	10166	376	0.58	table
+331	280	detected	11926	1206	0.67	table
+332	281	inferred	10625	397	0.65	table
+333	282	inferred	17453	1333	0.69	table
+334	283	inferred	21531	389	0.48	table
+335	284	detected	15043	1331	0.66	table
+336	285	detected	16013	400	0.46	table
+337	286	detected	16684	1246	0.68	table
+338	287	detected	12903	404	0.57	table
+339	288	detected	14954	1255	0.67	table
+340	289	detected	11835	292	0.49	table
+341	290	detected	14995	1227	0.64	table
+342	291	detected	9916	349	0.51	table
+343	292	detected	13729	1204	0.63	table,toc
+344	293	detected	11153	333	0.61	table
+345	294	inferred	13726	1226	0.68	table,toc
+346	295	detected	18684	499	0.52	table
+347	296	detected	19199	1436	0.66	table
+348	297	detected	21603	565	0.57	table
+349	298	detected	12150	1217	0.7	table
+350	299	detected	12613	401	0.69	table
+351	300	detected	19926	1367	0.68	table
+352	301	detected	10996	384	0.74	table
+353	302	detected	11550	1296	0.66	table
+354	303	detected	8520	248	0.68	table
+355	304	inferred	0	0	0.0	empty
+356	305	inferred	2311	1243	0.74	
+357	306	detected	15564	1530	0.65	table
+358	307	detected	14645	825	0.61	table
+359	308	detected	16892	1285	0.69	table
+360	309	detected	26380	543	0.42	table
+361	310	detected	15891	1283	0.59	table
+362	311	detected	14570	437	0.45	table
+363	312	detected	15257	1165	0.62	table
+364	313	detected	20746	270	0.22	table
+365	314	inferred	0	0	0.0	empty
+366	315	inferred	935	358	0.75	
+367	316	detected	13911	1648	0.82	table
+368	317	inferred	5518	2613	0.5	noisy
+369	318	detected	13708	1085	0.65	table
+370	319	detected	13384	365	0.55	table
+371	320	detected	16560	1210	0.65	table
+372	321	detected	22635	478	0.37	table
+373	322	inferred	0	0	0.0	empty
+374	323	inferred	1416	699	0.71	
+375	324	inferred	19462	2070	0.74	table
+376	3	detected	25299	2069	0.77	table
+377	4	inferred	25240	2175	0.79	table
+378	5	inferred	25434	2111	0.77	table
+379	6	inferred	24966	1996	0.75	table
+380	7	inferred	25011	2116	0.71	table
+381	8	inferred	24105	2105	0.71	table
+382	9	detected	19495	1992	0.73	table
+383	10	detected	18082	2038	0.74	table
+384	11	detected	23301	2072	0.69	table
+385	12	detected	26326	1864	0.63	table
+386	13	detected	23243	2158	0.78	table
+387	14	detected	27188	2172	0.63	table
+388	15	inferred	16850	2054	0.76	table
+389	16	inferred	23382	2015	0.69	table
+390	17	detected	22631	2180	0.7	table
+391	18	inferred	19956	2037	0.7	table
+392	19	inferred	16559	2027	0.77	table
+393	20	detected	17012	1945	0.76	table
+394	21	detected	16760	1847	0.82	table
+395	22	inferred	20724	2074	0.76	table
+396	23	inferred	17765	1987	0.86	table
+397	24	inferred	13234	1356	0.8	table
+398	25	inferred	2755	832	0.69	
+399	26	detected	15752	1232	0.53	table
+400	27	inferred	13682	1208	0.52	table
+401	28	inferred	18216	1234	0.52	table
+402	29	inferred	25573	1194	0.55	table
+403	30	detected	12278	1177	0.52	table
+404	31	detected	14705	1216	0.54	table
+405	32	detected	10078	948	0.54	table
+406	33	inferred	9100	904	0.61	table
+407	34	inferred	1108	506	0.75	
+408	35	inferred	62604	1358	0.47	table
+409	36	inferred	38029	462	0.27	table
+410	37	inferred	23259	1351	0.65	table
+411	38	inferred	57851	581	0.28	table
+412	39	inferred	269	140	0.78	
+413	40	inferred	24210	1155	0.6	table
+414	41	inferred	27326	543	0.18	table
+415	42	inferred	19653	1289	0.6	table
+416	45	inferred	427	177	0.73	
+417	46	inferred	12515	1342	0.66	table
+418	47	detected	12446	266	0.25	table
+419	48	inferred	10704	1551	0.8	table
+420	49	inferred	7117	656	0.7	table

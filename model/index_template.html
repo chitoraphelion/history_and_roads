@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Железные дороги России в 1914, 1919 и 1921 годах</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header class="top"><h1>Железные дороги России 1914 · 1919 · 1921</h1><nav>{{NAV}}</nav></header>
+<div class="page">
+<p>{{READING}}</p>
+<h2>Материалы для ревью</h2>
+<ul id="review-materials">
+  <li><a href="1914.html">Карта 1914 года</a> — довоенная сеть и вывоз зерна через порты.</li>
+  <li><a href="1919.html">Карта 1919 года</a> — как фронты меняют доступ к хлебу и углю.</li>
+  <li><a href="1921.html">Карта 1921 года</a> — сеть и доставка помощи в районы голода.</li>
+  <li><a href="rail_experiments.html">Проверки и варианты расчёта</a> — новые линии, очередь в Поволжье и вывоз хлеба из Сибири.</li>
+  <li><a href="mobilization.html">Мобилизация 1914 года: интерактивная страница</a> — движение эшелонов и сравнение сроков с проектом расписания № 19.</li>
+  <li><a href="interpretation_1914.html">Мобилизация 1914 года: общий разбор</a> — сопоставление расчётов с планом и свидетельствами о событиях.</li>
+  <li><a href="kvo_1914.html">Казанский округ в 1914 году</a> — отчёт о сроках прибытия XVI и XXIV корпусов.</li>
+  <li><a href="demob_1917_1918.html">Демобилизация 1917–1918 годов</a> — возвращение с Западного фронта в Казанский округ.</li>
+  <li><a href="sources.html">Источники и свидетельства</a> — каталог, оглавления и цитаты с указанием страниц.</li>
+</ul>
+
+<h2>Сравнение лет</h2>
+<p>Сравниваем состояние сети в трёх разных годах. Запасы, потребности и число поездов задаём для расчёта.</p>
+<div id="cmp"></div>
+<div id="bars"></div>
+
+<h2>Сколько груза пропустит сеть между районами</h2>
+<p>Показан верхний предел при первоочередной перевозке. Строки с ограничением по запасам и потребностям учитывают, сколько груза есть у поставщиков и сколько требуется получателям.</p>
+<div id="mf"></div>
+
+{{ASSUMPTIONS}}
+</div>
+<script>
+const R = {{RESULTS}};
+const fmt = (x, d = 0) => (x == null) ? "—" : Number(x).toLocaleString("ru-RU", { maximumFractionDigits: d, minimumFractionDigits: d });
+const Y = ["1914", "1919", "1921"];
+let h = `<table class="t"><thead><tr><th></th>${Y.map(y => `<th>${y}</th>`).join("")}</tr></thead><tbody>`;
+const rows = [
+  ["Ёмкость сети (множитель к 1914)", y => fmt(R[y].metrics.cap_factor, 2)],
+  ["Закрытые участки, км", y => fmt(R[y].metrics.km_closed)],
+  ["Зерно: потребность, ваг./сут", y => fmt(R[y].metrics.commodities.grain.need)],
+  ["Зерно: доставлено", y => fmt(R[y].metrics.commodities.grain.delivered)],
+  ["  — нехватка в целом (предложения меньше потребности)", y => fmt(R[y].metrics.commodities.grain.global_short)],
+  ["  — отрезано: продукт есть, но за фронтом/границей", y => fmt(R[y].metrics.commodities.grain.isolation)],
+  ["  — не пропустила сеть", y => fmt(R[y].metrics.commodities.grain.unmet_network)],
+  ["Уголь: потребность", y => fmt(R[y].metrics.commodities.coal.need)],
+  ["Уголь: доставлено", y => fmt(R[y].metrics.commodities.coal.delivered)],
+  ["Хлеб столицам: доля от потребности", y => fmt(100 * R[y].metrics.capitals_grain.delivered / R[y].metrics.capitals_grain.need) + "%"],
+  ["Средняя дальность перевозки зерна, км", y => fmt(R[y].metrics.commodities.grain.mean_km)],
+  ["Хлеб столицам при открытых стыках", y => R[y].metrics.unified && y === "1919" ? fmt(100 * R[y].metrics.unified.capitals_grain_delivered / R[y].metrics.capitals_grain.need) + "%" : "—"],
+];
+rows.forEach(([lab, f]) => h += `<tr><td>${lab}</td>${Y.map(y => `<td>${f(y)}</td>`).join("")}</tr>`);
+document.getElementById("cmp").innerHTML = h + "</tbody></table>";
+
+// стек: доставлено / нет продукта / не пропустила сеть — для зерна по годам
+(function () {
+  const W = 760, bh = 22, gap = 14, padL = 50, padR = 150;
+  const max = Math.max(...Y.map(y => R[y].metrics.commodities.grain.need));
+  const sx = v => (W - padL - padR) * v / max;
+  let s = `<svg viewBox="0 0 ${W} ${3 * (bh + gap) + 40}" width="100%" style="max-width:${W}px" class="chart" role="img" aria-label="Зерно: потребность и доставка по годам">`;
+  Y.forEach((y, i) => {
+    const c = R[y].metrics.commodities.grain, yy = 10 + i * (bh + gap);
+    const segs = [[c.delivered, "#c98500", "доставлено"], [c.global_short, "#5a5953", "нехватка в целом"], [c.isolation, "#8c8b84", "отрезано"], [c.unmet_network, "#f0efec", "не пропустила сеть"]];
+    let x = padL;
+    s += `<text x="${padL - 8}" y="${yy + bh / 2 + 4}" text-anchor="end" style="font-size:12px">${y}</text>`;
+    segs.forEach(([v, col, lab]) => {
+      if (v <= 0.5) return;
+      const w = Math.max(sx(v) - 2, 1);
+      s += `<rect x="${x}" y="${yy}" width="${w}" height="${bh}" rx="3" fill="${col}"><title>${y}: ${lab} — ${fmt(v)} ваг./сут</title></rect>`;
+      x += sx(v);
+    });
+    s += `<text x="${x + 6}" y="${yy + bh / 2 + 4}" style="font-size:11px">потребность ${fmt(c.need)}</text>`;
+  });
+  const ly = 10 + 3 * (bh + gap) + 6;
+  [["#c98500", "доставлено"], ["#5a5953", "нехватка в целом"], ["#8c8b84", "нет доступа к запасам"], ["#f0efec", "не пропустила сеть"]].forEach(([c, l], i) => {
+    s += `<rect x="${padL + [0, 130, 270, 470][i]}" y="${ly}" width="12" height="12" rx="2" fill="${c}"/><text x="${padL + [0, 130, 270, 470][i] + 17}" y="${ly + 10}" style="font-size:11px">${l}</text>`;
+  });
+  document.getElementById("bars").innerHTML = `<p class="small">Доставка зерна и причины недопоставки, вагонов в сутки.</p>` + s + "</svg>";
+})();
+
+// таблица max-flow
+(function () {
+  const keys = ["south", "blackearth", "volga", "siberia", "grain_all", "donbass", "famine_all", "famine_siberia", "famine_siberia_q"];
+  let t = `<table class="t"><thead><tr><th>Направление</th>${Y.map(y => `<th>${y}</th>`).join("")}</tr></thead><tbody>`;
+  keys.forEach(k => {
+    const any = Y.map(y => R[y].maxflow.find(m => m.key === k));
+    const first = any.find(Boolean);
+    if (!first) return;
+    t += `<tr><td>${first.title}</td>${any.map(m => m ? `<td>${fmt(m.value)}${m.need != null ? ` <span class="muted">/ ${fmt(m.need)}</span>` : ""}${m.need != null && m.value + 1e-6 < m.need ? " ⚠" : ""}</td>` : "<td>—</td>").join("")}</tr>`;
+  });
+  document.getElementById("mf").innerHTML = t + `</tbody></table><p class="small">После косой черты указано, сколько нужно получателям. В строках с ограничениями по запасам доставка зависит и от дорог, и от наличия груза.</p>`;
+})();
+</script>
+</body></html>
