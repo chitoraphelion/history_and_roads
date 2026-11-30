@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Железнодорожные перевозки России</title>
+  <style>
+  
+:root{
+  /* Документ одной колонкой; заголовки — книжная антиква, числа — моноширинные, акцент — сигнальный красный */
+  --bg:#f7f8f9;--surface:#ffffff;--fg:#1d2329;--muted:#5b6672;--line:#d9dee3;--accent:#b3261e;--accent-soft:#f3dedc;
+  --bar0:#9aa7b4;--bar1:#b3261e;--bar2:#e2a59f;
+  --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14181c;--surface:#1b2026;--fg:#e4e8ec;--muted:#9aa5b0;--line:#2e353d;--accent:#ef7a70;--accent-soft:#3a2523;
+  --bar0:#56626e;--bar1:#ef7a70;--bar2:#7d4a45;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14181c;--surface:#1b2026;--fg:#e4e8ec;--muted:#9aa5b0;--line:#2e353d;--accent:#ef7a70;--accent-soft:#3a2523;
+  --bar0:#56626e;--bar1:#ef7a70;--bar2:#7d4a45;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans)}
+main{max-width:46rem;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--serif);text-wrap:balance;line-height:1.25}
+h1{font-size:2rem;margin:0 0 .6rem;font-weight:600}
+h2{font-size:1.45rem;margin:2.6rem 0 .8rem;padding-top:1rem;border-top:1px solid var(--line);font-weight:600}
+h3{font-size:1.15rem;margin:1.8rem 0 .5rem;font-weight:600}
+h1+p{color:var(--muted);font-size:.95rem}
+p,li{max-width:65ch}
+ul,ol{padding-left:1.3rem;display:grid;gap:.35rem}
+strong{font-weight:600}
+code{font-family:var(--mono);font-size:.85em;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:0 .25em;overflow-wrap:anywhere}
+#s1,h2:first-of-type{}
+h2:first-of-type + ol{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:1rem 1rem 1rem 2.4rem}
+.tw{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;font-size:.9rem;min-width:100%}
+th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--muted);font-size:.78rem;letter-spacing:.03em;text-transform:uppercase}
+td.n{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+figure.chart{margin:1.2rem 0 1.4rem;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:12px}
+figure.chart svg{width:100%;height:auto;display:block}
+.grid{stroke:var(--line);stroke-width:1}
+.tick{fill:var(--muted);font:11px var(--mono)}
+.lab{fill:var(--fg);font:12.5px var(--sans)}
+.val{fill:var(--fg);font:12px var(--mono)}
+.b0{fill:var(--bar0)}.b1{fill:var(--bar1)}.b2{fill:var(--bar2)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.82rem;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.k0{background:var(--bar0)}.k1{background:var(--bar1)}.k2{background:var(--bar2)}
+.cap{font-size:.8rem;color:var(--muted);margin:.5rem 0 0}
+a{color:var(--accent)}
+
+  .priority{list-style:none;padding:0;gap:.85rem}
+  .priority li{max-width:none;background:var(--surface);border:1px solid var(--line);
+      border-left:3px solid var(--accent);border-radius:6px;padding:1rem 1.2rem}
+  .priority h3{margin:0 0 .3rem;font-size:1.25rem}
+  .priority p{margin:.35rem 0}
+  .related{display:flex;flex-wrap:wrap;gap:.3rem 1.15rem;font-size:.9rem}
+  footer{margin-top:2.4rem;padding-top:1rem;border-top:1px solid var(--line)}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Железнодорожные перевозки России</h1>
+  <p>В отчётах настоящее время относится к результатам расчёта, прошедшее к событиям и сведениям из источников. Допущения указаны отдельно. <a href="kvo_1914.html#s0">Обозначения</a></p>
+
+  <section aria-labelledby="main-studies">
+    <h2 id="main-studies">Основные отчёты</h2>
+    <ul class="priority">
+      <li>
+        <h3><a href="kvo_1914.html">Мобилизация 1914 года</a></h3>
+        <p>Сроки прибытия корпусов Казанского округа и их зависимость от готовности частей к отправке, расстояния и пропускной способности линий.</p>
+        <p class="related"><a href="mobilization.html">Карта эшелонов и диаграмма по плану № 19</a> · <a href="interpretation_1914.html">Общий разбор расчёта</a></p>
+      </li>
+      <li>
+        <h3><a href="demob_1917_1918.html">Демобилизация 1917–1918 годов</a></h3>
+        <p>Возвращение с Западного фронта в Казанский округ. Как сроки подхода к станциям и число поездов влияли на ожидание.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="examples">
+    <h2 id="examples">Другие расчёты</h2>
+    <ul>
+      <li><a href="1914.html">1914 год</a> — довоенная сеть и вывоз зерна через порты.</li>
+      <li><a href="1919.html">1919 год</a> — движение хлеба и угля через сеть, разделённую фронтами.</li>
+      <li><a href="1921.html">1921 год</a> — доставка помощи в районы голода.</li>
+      <li><a href="rail_experiments.html">Проверки и варианты расчёта</a> — новые линии, очереди, мосты и переправы.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><a href="sources.html">Каталог источников и цитаты из документов</a> · <a href="https://github.com/chitoraphelion/history_and_roads">Код и данные</a></p>
+    <p>Подложка карт — <a href="https://github.com/aourednik/historical-basemaps">Historical Basemaps</a>, <a href="https://github.com/aourednik/historical-basemaps/blob/master/LICENSE">GPL-3.0</a>. Границы и подписи изменены.</p>
+  </footer>
+</main>
+</body>
+</html>
